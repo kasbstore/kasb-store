@@ -836,3 +836,6 @@ html[dir="rtl"] .ic--dir { transform: scaleX(-1); }
 .addrlist { display: grid; gap: 10px; }
 .addrcard { border: 1px solid var(--line-2); background: var(--paper); padding: 14px; font-size: .86rem; }
 .account__form { max-width: 420px; border-top: 0; padding-top: 0; }
+
+/* badges never wrap into two lines over the product image */
+.pcard__badge { white-space: nowrap; max-width: calc(100% - 20px); }
