@@ -1,0 +1,502 @@
+{
+  "nav.home": {
+    "ar": "الرئيسية",
+    "en": "Home"
+  },
+  "nav.all": {
+    "ar": "كل المنتجات",
+    "en": "All products"
+  },
+  "nav.categories": {
+    "ar": "الأقسام",
+    "en": "Categories"
+  },
+  "nav.menu": {
+    "ar": "القائمة",
+    "en": "Menu"
+  },
+  "nav.close": {
+    "ar": "إغلاق",
+    "en": "Close"
+  },
+  "search.placeholder": {
+    "ar": "دوّر على موديل أو قسم…",
+    "en": "Search a model or category…"
+  },
+  "search.label": {
+    "ar": "بحث",
+    "en": "Search"
+  },
+  "search.title": {
+    "ar": "نتايج البحث",
+    "en": "Search results"
+  },
+  "search.count": {
+    "ar": "نتيجة",
+    "en": "results"
+  },
+  "search.empty.title": {
+    "ar": "مفيش نتايج",
+    "en": "Nothing found"
+  },
+  "search.empty.body": {
+    "ar": "جرّب كلمة تانية زي «لابتوب» أو «غلاية».",
+    "en": "Try another word, like laptop or kettle."
+  },
+  "header.cart": {
+    "ar": "السلة",
+    "en": "Cart"
+  },
+  "header.lang": {
+    "ar": "English",
+    "en": "العربية"
+  },
+  "home.eyebrow": {
+    "ar": "متجر إلكترونيات مصري",
+    "en": "An Egyptian electronics store"
+  },
+  "home.title": {
+    "ar": "كل اللي بيشتغل في بيتك، من مكان واحد",
+    "en": "Everything that runs your home, in one place"
+  },
+  "home.sub": {
+    "ar": "موبايلات ولابتوبات وصوتيات وأجهزة منزلية — مختارة واحدة واحدة، بضمان، وتوصيل لكل محافظات مصر.",
+    "en": "Phones, laptops, audio and home appliances — picked one by one, with warranty, delivered across Egypt."
+  },
+  "home.cta": {
+    "ar": "اتفرج على المنتجات",
+    "en": "Browse the products"
+  },
+  "home.cta2": {
+    "ar": "الأقسام",
+    "en": "Categories"
+  },
+  "home.card": {
+    "ar": "الأكثر طلبًا الأسبوع ده",
+    "en": "Most wanted this week"
+  },
+  "home.cats.title": {
+    "ar": "الأقسام",
+    "en": "Categories"
+  },
+  "home.cats.sub": {
+    "ar": "ابدأ من اللي محتاجه.",
+    "en": "Start from what you need."
+  },
+  "home.featured.title": {
+    "ar": "مختارين لك",
+    "en": "Picked for you"
+  },
+  "home.featured.sub": {
+    "ar": "منتجات بنوصي بيها من غير لف ودوران.",
+    "en": "Products we'd recommend without a detour."
+  },
+  "home.promise.title": {
+    "ar": "ليه كسب",
+    "en": "Why KASB"
+  },
+  "home.band.title": {
+    "ar": "جهازك بيوصل، وانت بتتأكد منه قبل ما تدفع.",
+    "en": "Your device arrives, and you check it before you pay."
+  },
+  "home.band.body": {
+    "ar": "تفتح الكرتونة قدام المندوب، تشوف الجهاز، وبعدين تدفع. لو فيه أي مشكلة، بترجعه من الباب.",
+    "en": "Open the box in front of the courier, look at the device, then pay. If something is wrong, it goes back from the door."
+  },
+  "home.band.cta": {
+    "ar": "اعرف أكتر عن الشحن",
+    "en": "How shipping works"
+  },
+  "home.all": {
+    "ar": "كل المنتجات",
+    "en": "All products"
+  },
+  "product.add": {
+    "ar": "أضف للسلة",
+    "en": "Add to cart"
+  },
+  "product.added": {
+    "ar": "اتضاف للسلة",
+    "en": "Added to cart"
+  },
+  "product.out": {
+    "ar": "خلص من المخزن",
+    "en": "Out of stock"
+  },
+  "product.low": {
+    "ar": "آخر {n} قطع",
+    "en": "Only {n} left"
+  },
+  "product.in": {
+    "ar": "متوفر",
+    "en": "In stock"
+  },
+  "product.qty": {
+    "ar": "الكمية",
+    "en": "Quantity"
+  },
+  "product.specs": {
+    "ar": "المواصفات",
+    "en": "Specifications"
+  },
+  "product.desc": {
+    "ar": "عن المنتج",
+    "en": "About this product"
+  },
+  "product.related": {
+    "ar": "من نفس القسم",
+    "en": "From the same category"
+  },
+  "product.sku": {
+    "ar": "كود المنتج",
+    "en": "SKU"
+  },
+  "product.brandLabel": {
+    "ar": "الماركة",
+    "en": "Brand"
+  },
+  "product.save": {
+    "ar": "وفّر {n}",
+    "en": "Save {n}"
+  },
+  "product.reviews": {
+    "ar": "{n} تقييم",
+    "en": "{n} reviews"
+  },
+  "product.delivery": {
+    "ar": "التوصيل",
+    "en": "Delivery"
+  },
+  "product.deliveryBody": {
+    "ar": "١–٣ أيام عمل لكل المحافظات. الشحن مجاني فوق {free}.",
+    "en": "1–3 working days nationwide. Free shipping over {free}."
+  },
+  "product.warranty": {
+    "ar": "الضمان",
+    "en": "Warranty"
+  },
+  "product.warrantyBody": {
+    "ar": "سنة ضمان محلي على الجهاز.",
+    "en": "One year of local warranty."
+  },
+  "product.returns": {
+    "ar": "الاستبدال",
+    "en": "Returns"
+  },
+  "product.returnsBody": {
+    "ar": "١٤ يوم استبدال لو الجهاز زي ما هو.",
+    "en": "14 days to exchange, device as received."
+  },
+  "product.notFound.title": {
+    "ar": "المنتج مش موجود",
+    "en": "Product not found"
+  },
+  "product.notFound.body": {
+    "ar": "يمكن الرابط قديم أو المنتج اتشال من المتجر.",
+    "en": "The link may be old, or the product was removed."
+  },
+  "cat.sort": {
+    "ar": "ترتيب",
+    "en": "Sort"
+  },
+  "sort.recommended": {
+    "ar": "الأنسب",
+    "en": "Recommended"
+  },
+  "sort.priceAsc": {
+    "ar": "الأرخص أولًا",
+    "en": "Price: low to high"
+  },
+  "sort.priceDesc": {
+    "ar": "الأغلى أولًا",
+    "en": "Price: high to low"
+  },
+  "sort.name": {
+    "ar": "الاسم",
+    "en": "Name"
+  },
+  "cat.count": {
+    "ar": "{n} منتج",
+    "en": "{n} products"
+  },
+  "cat.empty.title": {
+    "ar": "القسم فاضي دلوقتي",
+    "en": "This category is empty"
+  },
+  "cat.empty.body": {
+    "ar": "بنضيف منتجات جديدة كل أسبوع.",
+    "en": "We add new products every week."
+  },
+  "filter.brand": {
+    "ar": "الماركة",
+    "en": "Brand"
+  },
+  "filter.all": {
+    "ar": "الكل",
+    "en": "All"
+  },
+  "filter.clear": {
+    "ar": "مسح الفلاتر",
+    "en": "Clear filters"
+  },
+  "cart.title": {
+    "ar": "السلة",
+    "en": "Your cart"
+  },
+  "cart.empty.title": {
+    "ar": "السلة فاضية",
+    "en": "Your cart is empty"
+  },
+  "cart.empty.body": {
+    "ar": "ابدأ من قسم، أو شوف المنتجات اللي مختارينها. ",
+    "en": "Start from a category, or look at what we picked."
+  },
+  "cart.empty.cta": {
+    "ar": "اتفرج على المنتجات",
+    "en": "Browse products"
+  },
+  "cart.subtotal": {
+    "ar": "الإجمالي الفرعي",
+    "en": "Subtotal"
+  },
+  "cart.shipping": {
+    "ar": "الشحن",
+    "en": "Shipping"
+  },
+  "cart.free": {
+    "ar": "مجاني",
+    "en": "Free"
+  },
+  "cart.total": {
+    "ar": "الإجمالي",
+    "en": "Total"
+  },
+  "cart.checkout": {
+    "ar": "إتمام الطلب",
+    "en": "Checkout"
+  },
+  "cart.continue": {
+    "ar": "كمّل تسوق",
+    "en": "Keep shopping"
+  },
+  "cart.remove": {
+    "ar": "شيل",
+    "en": "Remove"
+  },
+  "cart.freeHint": {
+    "ar": "باقي {n} وتحصل على شحن مجاني.",
+    "en": "Add {n} more for free shipping."
+  },
+  "cart.freeDone": {
+    "ar": "شحن مجاني اتحقق.",
+    "en": "Free shipping unlocked."
+  },
+  "cart.items": {
+    "ar": "{n} منتج",
+    "en": "{n} items"
+  },
+  "checkout.title": {
+    "ar": "إتمام الطلب",
+    "en": "Checkout"
+  },
+  "checkout.back": {
+    "ar": "رجوع للسلة",
+    "en": "Back to cart"
+  },
+  "checkout.contact": {
+    "ar": "بيانات التواصل",
+    "en": "Contact details"
+  },
+  "checkout.name": {
+    "ar": "الاسم بالكامل",
+    "en": "Full name"
+  },
+  "checkout.phone": {
+    "ar": "رقم الموبايل",
+    "en": "Mobile number"
+  },
+  "checkout.email": {
+    "ar": "الإيميل",
+    "en": "Email"
+  },
+  "checkout.optional": {
+    "ar": "اختياري",
+    "en": "optional"
+  },
+  "checkout.addressTitle": {
+    "ar": "عنوان التوصيل",
+    "en": "Delivery address"
+  },
+  "checkout.governorate": {
+    "ar": "المحافظة",
+    "en": "Governorate"
+  },
+  "checkout.choose": {
+    "ar": "اختار المحافظة",
+    "en": "Choose a governorate"
+  },
+  "checkout.address": {
+    "ar": "العنوان بالتفصيل",
+    "en": "Street address"
+  },
+  "checkout.notes": {
+    "ar": "ملاحظات للمندوب",
+    "en": "Notes for the courier"
+  },
+  "checkout.payment": {
+    "ar": "طريقة الدفع",
+    "en": "Payment"
+  },
+  "checkout.summary": {
+    "ar": "ملخص الطلب",
+    "en": "Order summary"
+  },
+  "checkout.place": {
+    "ar": "تأكيد الطلب",
+    "en": "Place order"
+  },
+  "checkout.demo": {
+    "ar": "ده عرض تجريبي: مفيش دفع ولا شحن بيحصل. الطلب بيتسجل على جهازك بس.",
+    "en": "This is a demo: no payment and no delivery. The order is saved on your device only."
+  },
+  "checkout.required": {
+    "ar": "املأ الحقول المطلوبة.",
+    "en": "Fill the required fields."
+  },
+  "checkout.errName": {
+    "ar": "اكتب الاسم بالكامل.",
+    "en": "Enter your full name."
+  },
+  "checkout.errPhone": {
+    "ar": "رقم مصري ١١ رقم يبدأ بـ ٠١٠ أو ٠١١ أو ٠١٢ أو ٠١٥.",
+    "en": "An 11-digit Egyptian number starting 010, 011, 012 or 015."
+  },
+  "checkout.errEmail": {
+    "ar": "الإيميل مش صحيح.",
+    "en": "That email doesn't look right."
+  },
+  "checkout.errGov": {
+    "ar": "اختار المحافظة.",
+    "en": "Choose a governorate."
+  },
+  "checkout.errAddr": {
+    "ar": "اكتب العنوان بالتفصيل (١٠ حروف على الأقل).",
+    "en": "Enter a fuller address (at least 10 characters)."
+  },
+  "checkout.items": {
+    "ar": "المنتجات",
+    "en": "Items"
+  },
+  "order.title": {
+    "ar": "تم تسجيل الطلب",
+    "en": "Order recorded"
+  },
+  "order.number": {
+    "ar": "رقم الطلب",
+    "en": "Order number"
+  },
+  "order.thanks": {
+    "ar": "شكرًا يا {name}. ده ملخص طلبك، وهنكلمك على {phone} لتأكيد الميعاد.",
+    "en": "Thanks, {name}. Here is your summary — we'll call {phone} to confirm the time."
+  },
+  "order.summary": {
+    "ar": "ملخص الطلب",
+    "en": "Order summary"
+  },
+  "order.eta": {
+    "ar": "التوصيل المتوقع",
+    "en": "Expected delivery"
+  },
+  "order.etaValue": {
+    "ar": "١–٣ أيام عمل",
+    "en": "1–3 working days"
+  },
+  "order.continue": {
+    "ar": "كمّل تسوق",
+    "en": "Keep shopping"
+  },
+  "order.demo": {
+    "ar": "ده طلب تجريبي مسجل على جهازك، مفيش دفع ولا شحن.",
+    "en": "This is a demo order stored on your device. No payment, no delivery."
+  },
+  "order.payment": {
+    "ar": "الدفع",
+    "en": "Payment"
+  },
+  "order.deliverTo": {
+    "ar": "التوصيل إلى",
+    "en": "Deliver to"
+  },
+  "footer.contact": {
+    "ar": "تواصل",
+    "en": "Contact"
+  },
+  "footer.hours": {
+    "ar": "مواعيد العمل",
+    "en": "Opening hours"
+  },
+  "footer.payments": {
+    "ar": "طرق الدفع",
+    "en": "Payment"
+  },
+  "footer.rights": {
+    "ar": "كل الحقوق محفوظة",
+    "en": "All rights reserved"
+  },
+  "common.from": {
+    "ar": "من",
+    "en": "from"
+  },
+  "common.viewAll": {
+    "ar": "شوف الكل",
+    "en": "View all"
+  },
+  "common.notFound.title": {
+    "ar": "الصفحة مش موجودة",
+    "en": "Page not found"
+  },
+  "common.notFound.body": {
+    "ar": "الرابط اللي فتحته مش موجود في المتجر.",
+    "en": "That link isn't in the store."
+  },
+  "common.home": {
+    "ar": "الرئيسية",
+    "en": "Home"
+  },
+  "common.free": {
+    "ar": "مجاني",
+    "en": "Free"
+  },
+  "common.page": {
+    "ar": "معلومات",
+    "en": "Info"
+  },
+  "page.back": {
+    "ar": "رجوع للمتجر",
+    "en": "Back to the store"
+  },
+  "a11y.skip": {
+    "ar": "تخطَّ إلى المحتوى",
+    "en": "Skip to content"
+  },
+  "a11y.openCart": {
+    "ar": "افتح السلة",
+    "en": "Open cart"
+  },
+  "cat.allSub": {
+    "ar": "كل اللي في المتجر، في صفحة واحدة.",
+    "en": "Everything in the store, on one page."
+  },
+  "home.fact1": {
+    "ar": "توصيل ١–٣ أيام لكل مصر",
+    "en": "1–3 day delivery nationwide"
+  },
+  "home.fact2": {
+    "ar": "ضمان سنة على كل جهاز",
+    "en": "One-year warranty"
+  },
+  "home.fact3": {
+    "ar": "استبدال ١٤ يوم",
+    "en": "14-day exchange"
+  }
+}

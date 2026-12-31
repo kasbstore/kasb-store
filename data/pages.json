@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "shipping",
+    "title": { "ar": "الشحن والتوصيل", "en": "Shipping and delivery" },
+    "blocks": [
+      { "h": { "ar": "الميعاد", "en": "Timing" }, "p": { "ar": "الطلب بيوصلك في ١–٣ أيام عمل. القاهرة والجيزة غالبًا يوم واحد، والمحافظات البعيدة زي أسوان وسيناء ٣ أيام.", "en": "Orders arrive in 1–3 working days. Cairo and Giza are usually next day; Aswan and Sinai take the full three." } },
+      { "h": { "ar": "المصاريف", "en": "Cost" }, "p": { "ar": "الشحن ٥٠–٩٠ جنيه حسب المحافظة، ومجاني على أي طلب فوق ٥٠٠٠ جنيه. مصاريف المحافظة بتظهر في صفحة الدفع قبل التأكيد.", "en": "Shipping is 50–90 EGP by governorate and free on orders over 5,000 EGP. The exact fee appears at checkout before you confirm." } },
+      { "h": { "ar": "الأجهزة الكبيرة", "en": "Large appliances" }, "p": { "ar": "التلاجات والغسالات والتكييفات بنوصلها بفريق تركيب. التكييف شامل التركيب داخل القاهرة والجيزة.", "en": "Fridges, washers and air conditioners are delivered by an installation team. AC installation is included in Cairo and Giza." } }
+    ]
+  },
+  {
+    "slug": "returns",
+    "title": { "ar": "الاستبدال والضمان", "en": "Returns and warranty" },
+    "blocks": [
+      { "h": { "ar": "١٤ يوم استبدال", "en": "14-day exchange" }, "p": { "ar": "لو الجهاز مش مناسب، بترجعه في ١٤ يوم من الاستلام بشرط إنه زي ما وصل والكرتونة سليمة.", "en": "If the device isn't right, return it within 14 days of delivery as long as it's as received and the box is intact." } },
+      { "h": { "ar": "سنة ضمان", "en": "One-year warranty" }, "p": { "ar": "كل الأجهزة بضمان سنة محلي. التلاجات ليها ١٠ سنين على الكمبروسر.", "en": "Every device carries a one-year local warranty. Fridges get ten years on the compressor." } },
+      { "h": { "ar": "إزاي تعمل طلب", "en": "How to request" }, "p": { "ar": "كلمنا على الرقم اللي في الفوتر، وهنبعتلك مندوب يستلم الجهاز من البيت.", "en": "Call the number in the footer and we send a courier to collect it from your address." } }
+    ]
+  },
+  {
+    "slug": "payment",
+    "title": { "ar": "طرق الدفع", "en": "Payment methods" },
+    "blocks": [
+      { "h": { "ar": "دفع عند الاستلام", "en": "Cash on delivery" }, "p": { "ar": "الطريقة الأساسية: تفتح الكرتونة، تتأكد من الجهاز، وبعدين تدفع للمندوب كاش.", "en": "The default: open the box, check the device, then pay the courier in cash." } },
+      { "h": { "ar": "إنستاباي", "en": "InstaPay" }, "p": { "ar": "تحويل على رقم المتجر بعد تأكيد الطلب. هنبعتلك بيانات التحويل على واتساب.", "en": "Transfer to the store's InstaPay handle after confirming. We send the details on WhatsApp." } },
+      { "h": { "ar": "بطاقة بنكية", "en": "Card" }, "p": { "ar": "قيد التجهيز مع بوابة دفع مصرية. مش متاح دلوقتي.", "en": "Being set up with an Egyptian payment gateway. Not available yet." } }
+    ]
+  }
+]

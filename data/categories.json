@@ -1,0 +1,9 @@
+[
+  { "id": "phones", "slug": "phones", "order": 1, "name": { "ar": "موبايلات وتابلت", "en": "Phones & tablets" }, "blurb": { "ar": "موبايلات وتابلتات بضمان محلي", "en": "Phones and tablets with local warranty" }, "image": "assets/img/products/nova-air@760.jpg" },
+  { "id": "laptops", "slug": "laptops", "order": 2, "name": { "ar": "لابتوبات", "en": "Laptops" }, "blurb": { "ar": "للشغل والدراسة والجيمنج", "en": "For work, study and gaming" }, "image": "assets/img/products/ord-16-pro@760.jpg" },
+  { "id": "audio", "slug": "audio", "order": 3, "name": { "ar": "صوتيات", "en": "Audio" }, "blurb": { "ar": "هيدفونات وسماعات وسبيكرات", "en": "Headphones, earbuds and speakers" }, "image": "assets/img/products/studio-anc@760.jpg" },
+  { "id": "accessories", "slug": "accessories", "order": 4, "name": { "ar": "إكسسوارات وشواحن", "en": "Accessories" }, "blurb": { "ar": "باور بانك، راوتر، ساعات", "en": "Power banks, routers, watches" }, "image": "assets/img/products/power-20k@760.jpg" },
+  { "id": "screens", "slug": "screens", "order": 5, "name": { "ar": "شاشات وتلفزيونات", "en": "TVs & screens" }, "blurb": { "ar": "٤K وQLED بمقاسات مختلفة", "en": "4K and QLED in every size" }, "image": "assets/img/products/view-55@760.jpg" },
+  { "id": "home", "slug": "home", "order": 6, "name": { "ar": "أجهزة منزلية", "en": "Home appliances" }, "blurb": { "ar": "تلاجات وغسالات وتكييفات", "en": "Fridges, washers, air conditioners" }, "image": "assets/img/products/wash-9@760.jpg" },
+  { "id": "kitchen", "slug": "kitchen", "order": 7, "name": { "ar": "أجهزة مطبخ", "en": "Kitchen" }, "blurb": { "ar": "ميكروويف، غلايات، قهوة", "en": "Microwaves, kettles, coffee" }, "image": "assets/img/products/kettle-steel@760.jpg" }
+]

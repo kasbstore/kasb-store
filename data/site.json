@@ -1,0 +1,64 @@
+{
+  "brand": {
+    "name": { "ar": "كسب", "en": "KASB" },
+    "legal": { "ar": "كسب للتجارة الإلكترونية", "en": "KASB E-Commerce" },
+    "tagline": { "ar": "كل اللي بيشتغل في بيتك، من مكان واحد.", "en": "Everything that runs your home, in one place." }
+  },
+  "defaultLocale": "ar",
+  "locales": [
+    { "code": "ar", "label": "العربية", "short": "ع", "dir": "rtl" },
+    { "code": "en", "label": "English", "short": "EN", "dir": "ltr" }
+  ],
+  "currency": { "code": "EGP", "symbol": { "ar": "ج.م", "en": "EGP" } },
+  "contact": {
+    "phone": "010 0000 0000",
+    "whatsapp": "+201000000000",
+    "email": "support@kasb.eg",
+    "hours": { "ar": "من السبت للخميس، ١٠ ص – ٧ م", "en": "Sat–Thu, 10am – 7pm" }
+  },
+  "announcements": [
+    { "ar": "توصيل لكل محافظات مصر في ١–٣ أيام عمل", "en": "Delivery to every Egyptian governorate in 1–3 working days" },
+    { "ar": "دفع عند الاستلام متاح على كل الطلبات", "en": "Cash on delivery on every order" },
+    { "ar": "ضمان سنة على الأجهزة، واستبدال ١٤ يوم", "en": "One-year warranty and 14-day returns" }
+  ],
+  "promises": [
+    {
+      "n": "01",
+      "title": { "ar": "منتجات مختارة", "en": "Hand-picked stock" },
+      "body": { "ar": "مش بنعرض كل حاجة. بنختار موديلات بمواصفات تستاهل فلوسها، وبنكتب لك اللي فيها واللي مش فيها.", "en": "We don't list everything. We pick models worth their price and tell you what they do and don't do." }
+    },
+    {
+      "n": "02",
+      "title": { "ar": "دفع عند الاستلام", "en": "Pay on delivery" },
+      "body": { "ar": "تفتح الكرتونة، تتأكد بنفسك، وبعدين تدفع. متاح في كل المحافظات.", "en": "Open the box, check it yourself, then pay. Available in every governorate." }
+    },
+    {
+      "n": "03",
+      "title": { "ar": "ضمان واستبدال", "en": "Warranty and returns" },
+      "body": { "ar": "سنة ضمان على كل جهاز، و١٤ يوم استبدال لو المقاس أو الموديل مش مناسب.", "en": "A one-year warranty on every device and 14 days to exchange if the model isn't right." }
+    }
+  ],
+  "footer": {
+    "about": { "ar": "كسب متجر مصري للإلكترونيات والأجهزة المنزلية. بنبيع أجهزة مختارة، بضمان، وتوصيل لكل مصر.", "en": "KASB is an Egyptian electronics and home-appliance store. Selected devices, with warranty, delivered across Egypt." },
+    "columns": [
+      {
+        "title": { "ar": "المتجر", "en": "Shop" },
+        "links": [
+          { "ar": "كل المنتجات", "en": "All products", "href": "#/c/all" },
+          { "ar": "الموبايلات", "en": "Phones", "href": "#/c/phones" },
+          { "ar": "اللابتوبات", "en": "Laptops", "href": "#/c/laptops" },
+          { "ar": "الأجهزة المنزلية", "en": "Home appliances", "href": "#/c/home" }
+        ]
+      },
+      {
+        "title": { "ar": "المساعدة", "en": "Help" },
+        "links": [
+          { "ar": "الشحن والتوصيل", "en": "Shipping", "href": "#/info/shipping" },
+          { "ar": "الاستبدال والضمان", "en": "Returns and warranty", "href": "#/info/returns" },
+          { "ar": "طرق الدفع", "en": "Payment methods", "href": "#/info/payment" }
+        ]
+      }
+    ],
+    "rights": { "ar": "كل الحقوق محفوظة", "en": "All rights reserved" }
+  }
+}
