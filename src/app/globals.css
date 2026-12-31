@@ -597,6 +597,7 @@ html[dir="rtl"] .ticker__track { animation-name: slideR; }
 .band p { color: rgba(244,241,232,.72); margin-top: 16px; max-width: 42ch; }
 .band .btn { margin-top: 24px; }
 @media (min-width: 900px) { .band { grid-template-columns: 1.05fr .95fr; } }
+@media (max-width: 899px) { .band__art { display: none; } }
 
 /* ---------- promises ---------- */
 .promises { display: grid; gap: 0; border-top: 1px solid var(--line); }
