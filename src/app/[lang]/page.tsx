@@ -1,12 +1,9 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { GridBg, SpeakerArt } from "@/components/art";
-import { CategoryArt } from "@/components/catart";
-import { HeroScreens } from "@/components/heroScreens";
 import { Icon } from "@/components/icons";
 import { ProductCard } from "@/components/product";
 import {
-  bySlug, categories, featured, isLang, L, money, products, shipping, site, t, type Lang,
+  bySlug, categories, cur, featured, imgSmall, isLang, L, money, products, shipping, site, t, type Lang,
 } from "@/lib/catalog";
 
 export default async function Home({ params }: { params: Promise<{ lang: string }> }) {
@@ -27,7 +24,6 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
   return (
     <>
       <section className="hero">
-        <div className="hero__bg" aria-hidden="true"><GridBg /></div>
         <div className="wrap hero__grid">
           <div>
             <span className="tech" data-reveal="fade">{t("home.eyebrow", lang)}</span>
@@ -51,10 +47,13 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             </ul>
           </div>
 
-          <div className="hero__media" data-reveal="right">
-            <div className="hero__outline" aria-hidden="true" />
-            <HeroScreens />
-          </div>
+          <figure className="hero__shot" data-reveal="right">
+            <img src={imgSmall(hero.image)} alt={L(hero.name, lang)} />
+            <figcaption className="hero__cap">
+              <b>{L(hero.name, lang)}</b>
+              <em>{money(hero.price)} {cur(lang)}</em>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
@@ -82,7 +81,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             {categories.map((c, i) => (
               <Link className="catcard" href={`/${lang}/c/${c.slug}`} key={c.id} data-reveal style={{ "--d": i } as React.CSSProperties}>
                 <span className="catcard__img">
-                  <span className="catcard__art"><CategoryArt id={c.id} /></span>
+                  <img src={imgSmall(c.image)} alt={L(c.name, lang)} loading="lazy" />
                   <span className="catcard__num">{String(i + 1).padStart(2, "0")}</span>
                 </span>
                 <span className="catcard__body">
