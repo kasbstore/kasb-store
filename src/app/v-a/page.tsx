@@ -1,5 +1,6 @@
 import { Lockup } from "@/components/brand";
 import products from "@/data/products.json";
+import { imgSmall } from "@/lib/catalog";
 
 const nf = new Intl.NumberFormat("ar-EG", { maximumFractionDigits: 0 });
 const pick = products.filter((p) => p.featured).slice(0, 4);
@@ -27,7 +28,7 @@ export default function Page() {
           </dl>
         </div>
         <figure className="va__figure">
-          <img src={`/img/products/${hero.slug}.jpg`} alt={hero.name.ar} />
+          <img src={imgSmall(hero.image)} alt={hero.name.ar} />
           <figcaption>
             <b>{hero.name.ar}</b>
             <span>{hero.tagline.ar}</span>

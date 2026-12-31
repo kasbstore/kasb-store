@@ -1,5 +1,6 @@
 import { Lockup } from "@/components/brand";
 import products from "@/data/products.json";
+import { imgSmall } from "@/lib/catalog";
 
 const nf = new Intl.NumberFormat("ar-EG", { maximumFractionDigits: 0 });
 const hero = products.find((p) => p.slug === "zen-x5") || products[0];
@@ -15,7 +16,7 @@ export default function Page() {
       </header>
 
       <section className="vc__hero">
-        <div className="vc__imgwrap"><img src={`/img/products/${hero.slug}.jpg`} alt={hero.name.ar} /></div>
+        <div className="vc__imgwrap"><img src={imgSmall(hero.image)} alt={hero.name.ar} /></div>
         <div className="vc__copy">
           <p className="vc__kick">مصر · ٢٠٢٦</p>
           <h1>تكنولوجيا<br />بلا <em>لف ودوران.</em></h1>
@@ -43,7 +44,7 @@ export default function Page() {
           {show.map((p, i) => (
             <a className="vc__card" href={`/ar/p/${p.slug}/`} key={p.slug}>
               <span className="vc__num">{String(i + 1).padStart(2, "0")}</span>
-              <img src={`/img/products/${p.slug}.jpg`} alt={p.name.ar} />
+              <img src={imgSmall(p.image)} alt={p.name.ar} />
               <b>{p.name.ar}</b>
               <em>{nf.format(p.price)} ج.م</em>
             </a>

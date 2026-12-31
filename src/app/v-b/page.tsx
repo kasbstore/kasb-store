@@ -1,5 +1,6 @@
 import { Lockup } from "@/components/brand";
 import products from "@/data/products.json";
+import { imgSmall } from "@/lib/catalog";
 import categories from "@/data/categories.json";
 
 const nf = new Intl.NumberFormat("ar-EG", { maximumFractionDigits: 0 });
@@ -11,7 +12,7 @@ function Card({ p }: { p: (typeof products)[number] }) {
   return (
     <a className="vb__card" href={`/ar/p/${p.slug}/`}>
       <span className="vb__media">
-        <img src={`/img/products/${p.slug}.jpg`} alt={p.name.ar} />
+        <img src={imgSmall(p.image)} alt={p.name.ar} />
         {off > 0 && <i className="vb__off">-{off}٪</i>}
         {p.badge && <i className="vb__badge">{p.badge.ar}</i>}
       </span>
@@ -64,7 +65,7 @@ export default function Page() {
           <h3>عروض اليوم</h3>
           {deals.map((p) => (
             <a className="vb__deal" href={`/ar/p/${p.slug}/`} key={p.slug}>
-              <img src={`/img/products/${p.slug}.jpg`} alt="" />
+              <img src={imgSmall(p.image)} alt="" />
               <span><b>{p.name.ar}</b><s>{nf.format(p.compareAt || 0)}</s><strong>{nf.format(p.price)} ج.م</strong></span>
             </a>
           ))}
