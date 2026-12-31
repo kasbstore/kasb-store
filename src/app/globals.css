@@ -1044,14 +1044,14 @@ html[dir="rtl"] .guide__num { font-family: var(--font-display); font-size: clamp
 .vb__sechead { display: flex; align-items: baseline; justify-content: space-between; padding: 14px 0 12px; border-bottom: 1px solid #12120D; }
 .vb__sechead h2 { font-family: var(--font-display); font-size: 19px; margin: 0; }
 .vb__sechead span { font-size: 11px; color: #6b6558; }
-.vb__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 12px; }
-.vb__card { border: 1px solid #e3e0d6; display: flex; flex-direction: column; transition: border-color .3s, box-shadow .3s; }
+.vb__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 12px; align-items: stretch; }
+.vb__card { border: 1px solid #e3e0d6; display: flex; flex-direction: column; height: 100%; transition: border-color .3s, box-shadow .3s; }
 .vb__card:hover { border-color: #12120D; box-shadow: 0 10px 24px -18px rgba(18, 18, 13, .6); }
 .vb__media { position: relative; aspect-ratio: 1 / 1; background: #F7F5EE; display: block; }
 .vb__media img { width: 100%; height: 100%; object-fit: cover; }
 .vb__off { position: absolute; top: 8px; inset-inline-start: 8px; background: #B08A2E; color: #12120D; font-size: 11px; font-style: normal; padding: 3px 6px; font-weight: 600; }
 .vb__badge { position: absolute; bottom: 8px; inset-inline-end: 8px; background: rgba(18, 18, 13, .85); color: #F4F1E8; font-size: 10px; font-style: normal; padding: 3px 6px; }
-.vb__body { padding: 9px 10px 11px; display: grid; gap: 4px; }
+.vb__body { padding: 9px 10px 11px; display: grid; gap: 4px; flex: 1; align-content: start; }
 .vb__brand { font-family: var(--font-num); font-style: normal; font-size: 9.5px; letter-spacing: .18em; color: #8a8477; }
 .vb__name { font-size: 12.5px; font-weight: 600; line-height: 1.45; }
 .vb__rate { font-size: 10px; color: #B08A2E; letter-spacing: .1em; }
@@ -1062,7 +1062,7 @@ html[dir="rtl"] .guide__num { font-family: var(--font-display); font-size: clamp
 .vb__stock { font-size: 10px; }
 .vb__stock.is-in { color: #2f7d4f; }
 .vb__stock.is-out { color: #b3261e; }
-.vb__add { display: block; text-align: center; margin-top: 4px; padding: 7px; border: 1px solid #12120D; font-size: 11.5px; font-weight: 600; }
+.vb__add { display: block; text-align: center; margin-top: auto; padding: 7px; border: 1px solid #12120D; font-size: 11.5px; font-weight: 600; }
 .vb__card:hover .vb__add { background: #12120D; color: #F4F1E8; }
 .vb__side { display: grid; gap: 10px; padding-top: 14px; }
 .vb__side h3 { font-family: var(--font-display); font-size: 15px; margin: 0 0 2px; }
@@ -1083,14 +1083,14 @@ html[dir="rtl"] .guide__num { font-family: var(--font-display); font-size: clamp
 .vc__mark { height: 34px; color: #F4F1E8; }
 .vc__head nav { display: flex; gap: 22px; font-size: 13px; color: rgba(244, 241, 232, .72); }
 .vc__cart { margin-inline-start: auto; font-size: 12px; border: 1px solid rgba(244, 241, 232, .3); padding: 7px 12px; }
-.vc__hero { position: relative; display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; min-height: 72vh; padding: clamp(30px, 5vw, 60px) clamp(18px, 3vw, 40px); }
+.vc__hero { position: relative; display: grid; grid-template-columns: minmax(0, 1.02fr) minmax(0, .98fr); align-items: center; min-height: 72vh; padding: clamp(30px, 5vw, 60px) clamp(18px, 3vw, 40px); }
 .vc__imgwrap { position: relative; }
 .vc__imgwrap::after { content: ""; position: absolute; inset: -7% -12% -7% 4%; border: 1px solid rgba(176, 138, 46, .5); }
 .vc__imgwrap img { position: relative; z-index: 1; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; animation: vcZoom 18s ease-in-out infinite alternate; }
 @keyframes vcZoom { from { transform: scale(1); } to { transform: scale(1.06); } }
-.vc__copy { position: relative; z-index: 2; }
+.vc__copy { position: relative; z-index: 2; min-width: 0; padding-inline-end: clamp(0px, 2vw, 26px); }
 .vc__kick { font-size: 11px; letter-spacing: .3em; color: #B08A2E; margin: 0 0 18px; }
-.vc__hero h1 { font-family: var(--font-display); font-size: clamp(2.4rem, 6vw, 5.2rem); line-height: 1.02; letter-spacing: -.045em; margin: 0; }
+.vc__hero h1 { font-family: var(--font-display); font-size: clamp(2.2rem, 4.6vw, 4rem); line-height: 1.02; letter-spacing: -.045em; margin: 0; }
 .vc__hero h1 em { font-style: normal; color: #B08A2E; }
 .vc__sub { max-width: 34ch; margin: 22px 0 0; font-size: 14.5px; line-height: 1.8; color: rgba(244, 241, 232, .7); }
 .vc__btns { display: flex; gap: 10px; margin-top: 30px; flex-wrap: wrap; }

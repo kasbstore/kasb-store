@@ -16,7 +16,6 @@ export default function Page() {
       </header>
 
       <section className="vc__hero">
-        <div className="vc__imgwrap"><img src={imgSmall(hero.image)} alt={hero.name.ar} /></div>
         <div className="vc__copy">
           <p className="vc__kick">مصر · ٢٠٢٦</p>
           <h1>تكنولوجيا<br />بلا <em>لف ودوران.</em></h1>
@@ -30,6 +29,7 @@ export default function Page() {
             <b>{nf.format(hero.price)} <i>ج.م</i></b>
           </div>
         </div>
+        <div className="vc__imgwrap"><img src={imgSmall(hero.image)} alt={hero.name.ar} /></div>
       </section>
 
       <div className="vc__marquee" aria-hidden="true">
