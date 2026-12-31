@@ -469,6 +469,11 @@ body::after {
   margin-block: clamp(12px, 2vw, 22px) 0; max-width: 16ch;
 }
 html[dir="rtl"] .hero__title { line-height: 1.12; }
+@media (max-width: 760px) {
+  html[dir="rtl"] .hero__title { line-height: 1.26; letter-spacing: -.02em; }
+  html[dir="ltr"] .hero__title { line-height: 1.1; }
+  .hero__title .out { -webkit-text-stroke-width: 1.1px; }
+}
 .hero__title .out {
   color: transparent; -webkit-text-stroke: 1.4px var(--ink); paint-order: stroke fill;
 }
