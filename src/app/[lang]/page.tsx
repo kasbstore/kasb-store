@@ -2,6 +2,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Icon } from "@/components/icons";
 import { ProductCard } from "@/components/product";
+import { CategoryArt } from "@/components/catart";
+import { HeroSlider } from "@/components/heroSlider";
 import {
   bySlug, categories, cur, featured, imgSmall, isLang, L, money, products, shipping, site, t, type Lang,
 } from "@/lib/catalog";
@@ -15,6 +17,14 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
   const heroCat = categories.find((c) => c.id === hero.categoryId);
   const picks = featured(8);
   const [head, ...tail] = t("home.title", lang).split(/[،,]/);
+  const slideFor = (cat: string) =>
+    products.find((p) => p.categoryId === cat && p.featured) || products.find((p) => p.categoryId === cat) || products[0];
+  const heroSlides = ["phones", "laptops", "screens", "audio"].map((cat) => {
+    const p = slideFor(cat);
+    const c = categories.find((x) => x.id === cat);
+    return { img: imgSmall(p.image), name: L(p.name, lang), cat: c ? L(c.name, lang) : "" };
+  });
+
   const facts = [
     { icon: "truck", txt: t("home.fact1", lang) },
     { icon: "shield", txt: t("home.fact2", lang) },
@@ -23,39 +33,27 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
 
   return (
     <>
-      <section className="hero">
-        <div className="wrap hero__grid">
-          <div>
-            <span className="tech" data-reveal="fade">{t("home.eyebrow", lang)}</span>
-            <h1 className="hero__title" data-reveal>
-              {head.trim()}{" "}
-              <span className="out">{tail.join("،").trim()}</span>
-            </h1>
-            <p className="hero__lede" data-reveal style={{ "--d": 1 } as React.CSSProperties}>{t("home.sub", lang)}</p>
-            <div className="hero__actions" data-reveal style={{ "--d": 2 } as React.CSSProperties}>
-              <Link className="btn btn--gold" href={`/${lang}/c/all`}>
-                {t("home.cta", lang)}<Icon name="arrow" cls="ic--sm ic--dir" />
-              </Link>
-              <Link className="btn" href={`/${lang}/c/${categories[0].slug}`}>{t("home.cta2", lang)}</Link>
-            </div>
-            <ul className="hero__facts" data-reveal style={{ "--d": 3 } as React.CSSProperties}>
-              {facts.map((f) => (
-                <li className="hero__fact" key={f.txt}>
-                  <Icon name={f.icon} /><span>{f.txt}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <figure className="hero__shot" data-reveal="right">
-            <img src={imgSmall(hero.image)} alt={L(hero.name, lang)} />
-            <figcaption className="hero__cap">
-              <b>{L(hero.name, lang)}</b>
-              <em>{money(hero.price)} {cur(lang)}</em>
-            </figcaption>
-          </figure>
+      <HeroSlider slides={heroSlides}>
+        <span className="tech" data-reveal="fade">{t("home.eyebrow", lang)}</span>
+        <h1 className="hero__title" data-reveal>
+          {head.trim()}{" "}
+          <span className="out">{tail.join("،").trim()}</span>
+        </h1>
+        <p className="hero__lede" data-reveal style={{ "--d": 1 } as React.CSSProperties}>{t("home.sub", lang)}</p>
+        <div className="hero__actions" data-reveal style={{ "--d": 2 } as React.CSSProperties}>
+          <Link className="btn btn--gold" href={`/${lang}/c/all`}>
+            {t("home.cta", lang)}<Icon name="arrow" cls="ic--sm ic--dir" />
+          </Link>
+          <Link className="btn" href={`/${lang}/c/${categories[0].slug}`}>{t("home.cta2", lang)}</Link>
         </div>
-      </section>
+        <ul className="hero__facts" data-reveal style={{ "--d": 3 } as React.CSSProperties}>
+          {facts.map((f) => (
+            <li className="hero__fact" key={f.txt}>
+              <Icon name={f.icon} /><span>{f.txt}</span>
+            </li>
+          ))}
+        </ul>
+      </HeroSlider>
 
       <div className="ticker" aria-hidden="true">
         <div className="ticker__track">
@@ -81,7 +79,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             {categories.map((c, i) => (
               <Link className="catcard" href={`/${lang}/c/${c.slug}`} key={c.id} data-reveal style={{ "--d": i } as React.CSSProperties}>
                 <span className="catcard__img">
-                  <img src={c.image} alt={L(c.name, lang)} loading="lazy" />
+                  <span className="catcard__art"><CategoryArt id={c.id} /></span>
                   <span className="catcard__num">{String(i + 1).padStart(2, "0")}</span>
                 </span>
                 <span className="catcard__body">
