@@ -238,6 +238,16 @@ export function Header({ lang }: { lang: Lang }) {
 
   return (
     <>
+      <div className="ann">
+        <div className="ann__track">
+          {[0, 1].map((k) => (
+            <div className="ann__set" key={k} aria-hidden={k === 1}>
+              {site.announcements.map((a, i) => <span className="ann__item" key={i}>{L(a, lang)}</span>)}
+            </div>
+          ))}
+        </div>
+      </div>
+
       <header className={`hdr ${stuck ? "is-stuck" : ""}`}>
         <div className="wrap hdr__in">
           <Link className="brand" href={`/${lang}`} aria-label={L(site.brand.name, lang)}>
@@ -268,17 +278,6 @@ export function Header({ lang }: { lang: Lang }) {
         </div>
         <div className="hdr__progress"><i style={{ width: "var(--p, 0%)" }} /></div>
       </header>
-
-      <div className="ann">
-        <div className="ann__track">
-          {[0, 1].map((k) => (
-            <div className="ann__set" key={k} aria-hidden={k === 1}>
-              {site.announcements.map((a, i) => <span className="ann__item" key={i}>{L(a, lang)}</span>)}
-            </div>
-          ))}
-        </div>
-      </div>
-
 
       {/* search */}
       <div className={`searchp ${search ? "is-open" : ""}`} role="dialog" aria-modal="true" aria-label={t("search.title", lang)}>

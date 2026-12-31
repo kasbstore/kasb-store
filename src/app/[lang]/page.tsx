@@ -33,19 +33,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
 
   return (
     <>
-      <HeroSlider slides={heroSlides} below={
-        <div className="trustbar">
-          <div className="wrap">
-            <ul className="hero__facts trustbar__in">
-              {facts.map((f) => (
-                <li className="hero__fact" key={f.txt}>
-                  <Icon name={f.icon} /><span>{f.txt}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      }>
+      <HeroSlider slides={heroSlides}>
         <span className="tech" data-reveal="fade">{t("home.eyebrow", lang)}</span>
         <h1 className="hero__title" data-reveal>
           {head.trim()}{" "}
@@ -58,6 +46,13 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
           </Link>
           <Link className="btn" href={`/${lang}/c/${categories[0].slug}`}>{t("home.cta2", lang)}</Link>
         </div>
+        <ul className="hero__facts" data-reveal style={{ "--d": 3 } as React.CSSProperties}>
+          {facts.map((f) => (
+            <li className="hero__fact" key={f.txt}>
+              <Icon name={f.icon} /><span>{f.txt}</span>
+            </li>
+          ))}
+        </ul>
       </HeroSlider>
 
       <div className="ticker" aria-hidden="true">
