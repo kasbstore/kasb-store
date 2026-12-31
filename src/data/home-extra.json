@@ -1,0 +1,39 @@
+{
+  "offers": { "kicker": { "ar": "العروض", "en": "Offers" }, "title": { "ar": "عروض الأسبوع", "en": "This week's offers" } },
+  "how": {
+    "kicker": { "ar": "الطلب", "en": "Ordering" },
+    "title": { "ar": "إزاي تطلب", "en": "How to order" },
+    "steps": [
+      { "n": "1", "t": { "ar": "اختار", "en": "Choose" }, "b": { "ar": "ضيف الجهاز للسلة واكتب عنوانك.", "en": "Add the device to your cart and enter your address." } },
+      { "n": "2", "t": { "ar": "ادفع براحتك", "en": "Pay your way" }, "b": { "ar": "كاش عند الاستلام أو تحويل إنستاباي.", "en": "Cash on delivery or an InstaPay transfer." } },
+      { "n": "3", "t": { "ar": "استلم", "en": "Receive" }, "b": { "ar": "يوصلك في ١–٣ أيام عمل.", "en": "It arrives in 1–3 working days." } }
+    ]
+  },
+  "faq": {
+    "kicker": { "ar": "المساعدة", "en": "Help" },
+    "title": { "ar": "أسئلة شائعة", "en": "Common questions" },
+    "items": [
+      { "q": { "ar": "الشحن بكام؟", "en": "How much is shipping?" }, "a": { "ar": "من ٥٠ لـ٩٠ جنيه حسب المحافظة، ومجاني للطلبات فوق ٥٠٠٠ جنيه.", "en": "50–90 EGP by governorate, free on orders over 5,000 EGP." } },
+      { "q": { "ar": "الطلب بيوصل امتى؟", "en": "When will my order arrive?" }, "a": { "ar": "في ١–٣ أيام عمل.", "en": "In 1–3 working days." } },
+      { "q": { "ar": "أقدر أستبدل الجهاز؟", "en": "Can I return a device?" }, "a": { "ar": "أيوه، خلال ١٤ يوم من الاستلام بشرط إنه زي ما وصل والكرتونة سليمة.", "en": "Yes, within 14 days, as received and with the box intact." } },
+      { "q": { "ar": "الضمان مدته قد إيه؟", "en": "How long is the warranty?" }, "a": { "ar": "سنة محلي على كل جهاز، و١٠ سنين على كمبروسر التلاجة.", "en": "One year on every device, ten years on fridge compressors." } },
+      { "q": { "ar": "ينفع أدفع بالبطاقة؟", "en": "Can I pay by card?" }, "a": { "ar": "مش متاح دلوقتي. الدفع كاش عند الاستلام أو إنستاباي.", "en": "Not yet. Pay cash on delivery or by InstaPay." } }
+    ]
+  },
+  "reviews": {
+    "kicker": { "ar": "آراء العملاء", "en": "Reviews" },
+    "title": { "ar": "قالوا عن كسب", "en": "What customers say" },
+    "tag": { "ar": "نموذج تجريبي", "en": "Sample" },
+    "body": { "ar": "مكان رأي العميل: تجربته مع الجهاز والتوصيل وخدمة المتجر.", "en": "Placeholder for a customer's review of the device, delivery and service." },
+    "names": [
+      { "ar": "اسم العميل 1", "en": "Customer name 1" },
+      { "ar": "اسم العميل 2", "en": "Customer name 2" },
+      { "ar": "اسم العميل 3", "en": "Customer name 3" }
+    ]
+  },
+  "wa": {
+    "title": { "ar": "محتار تختار إيه؟", "en": "Not sure what to pick?" },
+    "body": { "ar": "ابعتلنا على واتساب وهنساعدك تختار الجهاز المناسب.", "en": "Message us on WhatsApp and we will help you choose." },
+    "cta": { "ar": "كلمنا على واتساب (تجريبي)", "en": "Chat on WhatsApp (demo)" }
+  }
+}

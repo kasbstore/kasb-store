@@ -1,0 +1,37 @@
+name: build-and-publish
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages-build
+  cancel-in-progress: true
+
+jobs:
+  build:
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: node scripts/build-pages.mjs
+      - name: Publish docs/
+        run: |
+          git config user.name "kasb-bot"
+          git config user.email "bot@kasb.example"
+          git add -A docs
+          if git diff --cached --quiet; then
+            echo "no output change"
+          else
+            git commit -m "build: publish from source [skip ci]"
+            git push
+          fi
