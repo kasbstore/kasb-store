@@ -26,8 +26,8 @@ export function ProductCard({ p, lang, i = 0 }: { p: Product; lang: Lang; i?: nu
         </div>
       </div>
       {!out && (
-        <button className="pcard__quick" onClick={() => add(p.slug)}>
-          <Icon name="plus" cls="ic--sm" />{t("product.add", lang)}
+        <button className="pcard__quick" onClick={() => add(p.slug)} aria-label={`${t("product.add", lang)} — ${L(p.name, lang)}`}>
+          <Icon name="plus" cls="ic--sm" /><span>{t("product.add", lang)}</span>
         </button>
       )}
     </article>

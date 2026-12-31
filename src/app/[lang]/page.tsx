@@ -1,10 +1,11 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { GridBg, Seal, SpeakerArt, LaptopArt } from "@/components/art";
+import { GridBg, Seal, SpeakerArt } from "@/components/art";
+import { CategoryArt } from "@/components/catart";
 import { Icon } from "@/components/icons";
 import { ProductCard } from "@/components/product";
 import {
-  bySlug, categories, featured, isLang, imgSmall, L, money, price, products, site, t, type Lang,
+  bySlug, categories, featured, isLang, L, money, products, shipping, site, t, type Lang,
 } from "@/lib/catalog";
 
 export default async function Home({ params }: { params: Promise<{ lang: string }> }) {
@@ -93,7 +94,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             {categories.map((c, i) => (
               <Link className="catcard" href={`/${lang}/c/${c.slug}`} key={c.id} data-reveal style={{ "--d": i } as React.CSSProperties}>
                 <span className="catcard__img">
-                  <img src={c.image} alt="" loading="lazy" />
+                  <span className="catcard__art"><CategoryArt id={c.id} /></span>
                   <span className="catcard__num">{String(i + 1).padStart(2, "0")}</span>
                 </span>
                 <span className="catcard__body">
@@ -126,10 +127,15 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
       <section className="sec sec--ink">
         <div className="wrap band">
           <div>
-            <span className="tech" style={{ color: "var(--gold-2)" }}>03 / {lang === "ar" ? "الدفع" : "Payment"}</span>
+            <span className="tech" style={{ color: "var(--gold-2)" }}>03 / {t("home.band.kicker", lang)}</span>
             <h2 style={{ marginTop: 14 }} data-reveal>{t("home.band.title", lang)}</h2>
             <p data-reveal style={{ "--d": 1 } as React.CSSProperties}>{t("home.band.body", lang)}</p>
-            <Link className="btn btn--cream" href={`/${lang}/info/shipping`} data-reveal style={{ "--d": 2 } as React.CSSProperties}>
+            <div className="paychips" data-reveal style={{ "--d": 2 } as React.CSSProperties}>
+              {shipping.payments.filter((pm) => pm.enabled).map((pm) => (
+                <span className="paychip" key={pm.id}><Icon name={pm.id === "cod" ? "truck" : pm.id === "card" ? "card" : pm.id === "wallet" ? "phone" : "clock"} cls="ic--sm" />{L(pm.name, lang)}</span>
+              ))}
+            </div>
+            <Link className="btn btn--cream" href={`/${lang}/info/payment/`} data-reveal style={{ "--d": 3 } as React.CSSProperties}>
               {t("home.band.cta", lang)}<Icon name="arrow" cls="ic--sm ic--dir" />
             </Link>
           </div>
@@ -155,9 +161,6 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
         </div>
       </section>
 
-      <section className="sec sec--tight" style={{ display: "none" }} aria-hidden="true">
-        <div className="wrap"><LaptopArt /></div>
-      </section>
     </>
   );
 }

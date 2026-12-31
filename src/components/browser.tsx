@@ -33,11 +33,12 @@ export function CategoryBrowser({ lang, list, base }: { lang: Lang; list: Produc
         </div>
         <div className="toolbar__right">
           <span className="count">{t("cat.count", lang, { n: shown.length })}</span>
-          <div className="chips" style={{ gap: 4 }}>
-            {SORTS.map((s) => (
-              <button key={s} className={`chip ${sort === s ? "is-on" : ""}`} onClick={() => setSort(s)}>{t(`sort.${s}`, lang)}</button>
-            ))}
-          </div>
+          <label className="sortsel">
+            <span className="sr-only">{t("cat.sort", lang)}</span>
+            <select value={sort} onChange={(e) => setSort(e.target.value as (typeof SORTS)[number])}>
+              {SORTS.map((s) => <option key={s} value={s}>{t(`sort.${s}`, lang)}</option>)}
+            </select>
+          </label>
         </div>
       </div>
       {shown.length ? (

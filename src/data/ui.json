@@ -56,16 +56,16 @@
     "en": "An Egyptian electronics store"
   },
   "home.title": {
-    "ar": "كل اللي بيشتغل في بيتك، من مكان واحد",
-    "en": "Everything that runs your home, in one place"
+    "ar": "تقنية مختارة، بضمان وتوصيل لكل مصر",
+    "en": "Selected tech, warranted and delivered across Egypt"
   },
   "home.sub": {
-    "ar": "موبايلات ولابتوبات وصوتيات وأجهزة منزلية — مختارة واحدة واحدة، بضمان، وتوصيل لكل محافظات مصر.",
-    "en": "Phones, laptops, audio and home appliances — picked one by one, with warranty, delivered across Egypt."
+    "ar": "موبايلات ولابتوبات وصوتيات وشاشات وأجهزة مطبخ — بنختار الموديلات واحدة واحدة، بنكتب مواصفاتها بصراحة، وبنوصلها لباب البيت.",
+    "en": "Phones, laptops, audio, screens and kitchen appliances — picked one by one, described honestly, delivered to your door."
   },
   "home.cta": {
-    "ar": "اتفرج على المنتجات",
-    "en": "Browse the products"
+    "ar": "اتفرج على الأجهزة",
+    "en": "Browse the devices"
   },
   "home.cta2": {
     "ar": "الأقسام",
@@ -80,32 +80,32 @@
     "en": "Categories"
   },
   "home.cats.sub": {
-    "ar": "ابدأ من اللي محتاجه.",
-    "en": "Start from what you need."
+    "ar": "سبعة أقسام، كل واحد فيه موديلات مختارة بس.",
+    "en": "Seven categories, each with only the models worth buying."
   },
   "home.featured.title": {
     "ar": "مختارين لك",
     "en": "Picked for you"
   },
   "home.featured.sub": {
-    "ar": "منتجات بنوصي بيها من غير لف ودوران.",
-    "en": "Products we'd recommend without a detour."
+    "ar": "أجهزة بنوصي بيها من غير لف ودوران.",
+    "en": "Devices we would recommend without a detour."
   },
   "home.promise.title": {
     "ar": "ليه كسب",
     "en": "Why KASB"
   },
   "home.band.title": {
-    "ar": "جهازك بيوصل، وانت بتتأكد منه قبل ما تدفع.",
-    "en": "Your device arrives, and you check it before you pay."
+    "ar": "ادفع بالطريقة اللي تريحك.",
+    "en": "Pay the way that suits you."
   },
   "home.band.body": {
-    "ar": "تفتح الكرتونة قدام المندوب، تشوف الجهاز، وبعدين تدفع. لو فيه أي مشكلة، بترجعه من الباب.",
-    "en": "Open the box in front of the courier, look at the device, then pay. If something is wrong, it goes back from the door."
+    "ar": "عند الاستلام، بطاقة، محفظة موبايل، أو تقسيط لحد ١٢ شهر. كل طريقة ليها شروطها مكتوبة قبل ما تأكد الطلب.",
+    "en": "On delivery, by card, mobile wallet, or up to 12 months installments. Every method's terms are shown before you confirm."
   },
   "home.band.cta": {
-    "ar": "اعرف أكتر عن الشحن",
-    "en": "How shipping works"
+    "ar": "شوف طرق الدفع",
+    "en": "See payment methods"
   },
   "home.all": {
     "ar": "كل المنتجات",
@@ -498,5 +498,213 @@
   "home.fact3": {
     "ar": "استبدال ١٤ يوم",
     "en": "14-day exchange"
+  },
+  "home.band.kicker": {
+    "ar": "الدفع",
+    "en": "Payment"
+  },
+  "cat.index": {
+    "ar": "قسم",
+    "en": "Category"
+  },
+  "filter.sortBy": {
+    "ar": "الترتيب",
+    "en": "Sort"
+  },
+  "auth.signin.title": {
+    "ar": "تسجيل الدخول",
+    "en": "Sign in"
+  },
+  "auth.signup.title": {
+    "ar": "حساب جديد",
+    "en": "Create account"
+  },
+  "auth.forgot.title": {
+    "ar": "نسيت الباسورد",
+    "en": "Forgot password"
+  },
+  "auth.profile.title": {
+    "ar": "حسابي",
+    "en": "My account"
+  },
+  "auth.email": {
+    "ar": "الإيميل",
+    "en": "Email"
+  },
+  "auth.password": {
+    "ar": "الباسورد",
+    "en": "Password"
+  },
+  "auth.password2": {
+    "ar": "تأكيد الباسورد",
+    "en": "Confirm password"
+  },
+  "auth.name": {
+    "ar": "الاسم",
+    "en": "Full name"
+  },
+  "auth.phone": {
+    "ar": "الموبايل",
+    "en": "Mobile number"
+  },
+  "auth.signin.cta": {
+    "ar": "دخول",
+    "en": "Sign in"
+  },
+  "auth.signup.cta": {
+    "ar": "اعمل حساب",
+    "en": "Create account"
+  },
+  "auth.signout": {
+    "ar": "تسجيل خروج",
+    "en": "Sign out"
+  },
+  "auth.noAccount": {
+    "ar": "معندكش حساب؟",
+    "en": "No account yet?"
+  },
+  "auth.haveAccount": {
+    "ar": "عندك حساب؟",
+    "en": "Already have an account?"
+  },
+  "auth.forgotLink": {
+    "ar": "نسيت الباسورد؟",
+    "en": "Forgot your password?"
+  },
+  "auth.reset.cta": {
+    "ar": "ابعتلي رابط الاستعادة",
+    "en": "Send me a reset link"
+  },
+  "auth.reset.sent": {
+    "ar": "لو الإيميل ده مسجل عندنا، هيوصلك رابط استعادة خلال دقايق.",
+    "en": "If that email is registered, a reset link arrives within minutes."
+  },
+  "auth.demo": {
+    "ar": "ده حساب تجريبي بيتحفظ في المتصفح بس. مفيش سيرفر ولا إيميل حقيقي لسه.",
+    "en": "This is a demo account stored in the browser only. No server and no real email yet."
+  },
+  "auth.errEmail": {
+    "ar": "اكتب إيميل صح",
+    "en": "Enter a valid email"
+  },
+  "auth.errPassword": {
+    "ar": "الباسورد ٨ حروف على الأقل",
+    "en": "Password needs at least 8 characters"
+  },
+  "auth.errMatch": {
+    "ar": "الباسوردين مش زي بعض",
+    "en": "Passwords do not match"
+  },
+  "auth.errName": {
+    "ar": "اكتب اسمك",
+    "en": "Enter your name"
+  },
+  "auth.errPhone": {
+    "ar": "رقم موبايل مصري صح",
+    "en": "Enter a valid Egyptian mobile number"
+  },
+  "auth.errExists": {
+    "ar": "فيه حساب بالإيميل ده بالفعل",
+    "en": "An account with this email already exists"
+  },
+  "auth.errCredentials": {
+    "ar": "الإيميل أو الباسورد غلط",
+    "en": "Wrong email or password"
+  },
+  "auth.welcome": {
+    "ar": "أهلاً {name}",
+    "en": "Welcome, {name}"
+  },
+  "profile.orders": {
+    "ar": "الطلبات",
+    "en": "Orders"
+  },
+  "profile.payments": {
+    "ar": "المدفوعات",
+    "en": "Payments"
+  },
+  "profile.addresses": {
+    "ar": "العناوين",
+    "en": "Addresses"
+  },
+  "profile.details": {
+    "ar": "بياناتي",
+    "en": "My details"
+  },
+  "profile.noOrders": {
+    "ar": "مفيش طلبات لسه.",
+    "en": "No orders yet."
+  },
+  "profile.noPayments": {
+    "ar": "مفيش طريقة دفع محفوظة.",
+    "en": "No saved payment method."
+  },
+  "profile.orderStatus": {
+    "ar": "الحالة",
+    "en": "Status"
+  },
+  "profile.status.new": {
+    "ar": "اتسجل",
+    "en": "Placed"
+  },
+  "profile.status.processing": {
+    "ar": "بيتجهز",
+    "en": "Preparing"
+  },
+  "profile.status.shipped": {
+    "ar": "في الطريق",
+    "en": "On the way"
+  },
+  "profile.savedCard": {
+    "ar": "بطاقة محفوظة",
+    "en": "Saved card"
+  },
+  "profile.codDefault": {
+    "ar": "الدفع عند الاستلام",
+    "en": "Cash on delivery"
+  },
+  "profile.saveChanges": {
+    "ar": "حفظ",
+    "en": "Save"
+  },
+  "profile.saved": {
+    "ar": "اتحفظ",
+    "en": "Saved"
+  },
+  "promo.title": {
+    "ar": "إعلان كسب",
+    "en": "KASB promo"
+  },
+  "promo.body": {
+    "ar": "فيديو قصير للريلز والستوري، معمول بأنيميشن من نفس هوية البراند.",
+    "en": "A short cut for reels and stories, animated from the same brand system."
+  },
+  "promo.download": {
+    "ar": "نزّل الفيديو",
+    "en": "Download the video"
+  },
+  "nav.account": {
+    "ar": "حسابي",
+    "en": "Account"
+  },
+  "nav.signin": {
+    "ar": "دخول",
+    "en": "Sign in"
+  },
+  "header.account": {
+    "ar": "حسابي",
+    "en": "My account"
+  },
+  "common.optional": {
+    "ar": "اختياري",
+    "en": "optional"
+  },
+  "common.show": {
+    "ar": "إظهار",
+    "en": "Show"
+  },
+  "common.hide": {
+    "ar": "إخفاء",
+    "en": "Hide"
   }
 }

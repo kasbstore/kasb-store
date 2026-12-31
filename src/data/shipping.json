@@ -2,42 +2,279 @@
   "policy": {
     "freeOver": 5000,
     "flat": 65,
-    "etaDays": [1, 3],
+    "etaDays": [
+      1,
+      3
+    ],
     "returnsDays": 14,
     "warrantyMonths": 12
   },
   "governorates": [
-    { "id": "cairo", "name": { "ar": "القاهرة", "en": "Cairo" }, "fee": 50 },
-    { "id": "giza", "name": { "ar": "الجيزة", "en": "Giza" }, "fee": 50 },
-    { "id": "alexandria", "name": { "ar": "الإسكندرية", "en": "Alexandria" }, "fee": 60 },
-    { "id": "qalyubia", "name": { "ar": "القليوبية", "en": "Qalyubia" }, "fee": 55 },
-    { "id": "dakahlia", "name": { "ar": "الدقهلية", "en": "Dakahlia" }, "fee": 65 },
-    { "id": "sharqia", "name": { "ar": "الشرقية", "en": "Sharqia" }, "fee": 65 },
-    { "id": "gharbia", "name": { "ar": "الغربية", "en": "Gharbia" }, "fee": 65 },
-    { "id": "monufia", "name": { "ar": "المنوفية", "en": "Monufia" }, "fee": 65 },
-    { "id": "beheira", "name": { "ar": "البحيرة", "en": "Beheira" }, "fee": 65 },
-    { "id": "kafr-el-sheikh", "name": { "ar": "كفر الشيخ", "en": "Kafr El Sheikh" }, "fee": 65 },
-    { "id": "damietta", "name": { "ar": "دمياط", "en": "Damietta" }, "fee": 65 },
-    { "id": "portsaid", "name": { "ar": "بورسعيد", "en": "Port Said" }, "fee": 70 },
-    { "id": "ismailia", "name": { "ar": "الإسماعيلية", "en": "Ismailia" }, "fee": 70 },
-    { "id": "suez", "name": { "ar": "السويس", "en": "Suez" }, "fee": 70 },
-    { "id": "fayoum", "name": { "ar": "الفيوم", "en": "Fayoum" }, "fee": 70 },
-    { "id": "beni-suef", "name": { "ar": "بني سويف", "en": "Beni Suef" }, "fee": 70 },
-    { "id": "minya", "name": { "ar": "المنيا", "en": "Minya" }, "fee": 75 },
-    { "id": "asyut", "name": { "ar": "أسيوط", "en": "Asyut" }, "fee": 75 },
-    { "id": "sohag", "name": { "ar": "سوهاج", "en": "Sohag" }, "fee": 75 },
-    { "id": "qena", "name": { "ar": "قنا", "en": "Qena" }, "fee": 80 },
-    { "id": "luxor", "name": { "ar": "الأقصر", "en": "Luxor" }, "fee": 80 },
-    { "id": "aswan", "name": { "ar": "أسوان", "en": "Aswan" }, "fee": 85 },
-    { "id": "red-sea", "name": { "ar": "البحر الأحمر", "en": "Red Sea" }, "fee": 85 },
-    { "id": "matrouh", "name": { "ar": "مطروح", "en": "Matrouh" }, "fee": 85 },
-    { "id": "new-valley", "name": { "ar": "الوادي الجديد", "en": "New Valley" }, "fee": 90 },
-    { "id": "north-sinai", "name": { "ar": "شمال سيناء", "en": "North Sinai" }, "fee": 90 },
-    { "id": "south-sinai", "name": { "ar": "جنوب سيناء", "en": "South Sinai" }, "fee": 90 }
+    {
+      "id": "cairo",
+      "name": {
+        "ar": "القاهرة",
+        "en": "Cairo"
+      },
+      "fee": 50
+    },
+    {
+      "id": "giza",
+      "name": {
+        "ar": "الجيزة",
+        "en": "Giza"
+      },
+      "fee": 50
+    },
+    {
+      "id": "alexandria",
+      "name": {
+        "ar": "الإسكندرية",
+        "en": "Alexandria"
+      },
+      "fee": 60
+    },
+    {
+      "id": "qalyubia",
+      "name": {
+        "ar": "القليوبية",
+        "en": "Qalyubia"
+      },
+      "fee": 55
+    },
+    {
+      "id": "dakahlia",
+      "name": {
+        "ar": "الدقهلية",
+        "en": "Dakahlia"
+      },
+      "fee": 65
+    },
+    {
+      "id": "sharqia",
+      "name": {
+        "ar": "الشرقية",
+        "en": "Sharqia"
+      },
+      "fee": 65
+    },
+    {
+      "id": "gharbia",
+      "name": {
+        "ar": "الغربية",
+        "en": "Gharbia"
+      },
+      "fee": 65
+    },
+    {
+      "id": "monufia",
+      "name": {
+        "ar": "المنوفية",
+        "en": "Monufia"
+      },
+      "fee": 65
+    },
+    {
+      "id": "beheira",
+      "name": {
+        "ar": "البحيرة",
+        "en": "Beheira"
+      },
+      "fee": 65
+    },
+    {
+      "id": "kafr-el-sheikh",
+      "name": {
+        "ar": "كفر الشيخ",
+        "en": "Kafr El Sheikh"
+      },
+      "fee": 65
+    },
+    {
+      "id": "damietta",
+      "name": {
+        "ar": "دمياط",
+        "en": "Damietta"
+      },
+      "fee": 65
+    },
+    {
+      "id": "portsaid",
+      "name": {
+        "ar": "بورسعيد",
+        "en": "Port Said"
+      },
+      "fee": 70
+    },
+    {
+      "id": "ismailia",
+      "name": {
+        "ar": "الإسماعيلية",
+        "en": "Ismailia"
+      },
+      "fee": 70
+    },
+    {
+      "id": "suez",
+      "name": {
+        "ar": "السويس",
+        "en": "Suez"
+      },
+      "fee": 70
+    },
+    {
+      "id": "fayoum",
+      "name": {
+        "ar": "الفيوم",
+        "en": "Fayoum"
+      },
+      "fee": 70
+    },
+    {
+      "id": "beni-suef",
+      "name": {
+        "ar": "بني سويف",
+        "en": "Beni Suef"
+      },
+      "fee": 70
+    },
+    {
+      "id": "minya",
+      "name": {
+        "ar": "المنيا",
+        "en": "Minya"
+      },
+      "fee": 75
+    },
+    {
+      "id": "asyut",
+      "name": {
+        "ar": "أسيوط",
+        "en": "Asyut"
+      },
+      "fee": 75
+    },
+    {
+      "id": "sohag",
+      "name": {
+        "ar": "سوهاج",
+        "en": "Sohag"
+      },
+      "fee": 75
+    },
+    {
+      "id": "qena",
+      "name": {
+        "ar": "قنا",
+        "en": "Qena"
+      },
+      "fee": 80
+    },
+    {
+      "id": "luxor",
+      "name": {
+        "ar": "الأقصر",
+        "en": "Luxor"
+      },
+      "fee": 80
+    },
+    {
+      "id": "aswan",
+      "name": {
+        "ar": "أسوان",
+        "en": "Aswan"
+      },
+      "fee": 85
+    },
+    {
+      "id": "red-sea",
+      "name": {
+        "ar": "البحر الأحمر",
+        "en": "Red Sea"
+      },
+      "fee": 85
+    },
+    {
+      "id": "matrouh",
+      "name": {
+        "ar": "مطروح",
+        "en": "Matrouh"
+      },
+      "fee": 85
+    },
+    {
+      "id": "new-valley",
+      "name": {
+        "ar": "الوادي الجديد",
+        "en": "New Valley"
+      },
+      "fee": 90
+    },
+    {
+      "id": "north-sinai",
+      "name": {
+        "ar": "شمال سيناء",
+        "en": "North Sinai"
+      },
+      "fee": 90
+    },
+    {
+      "id": "south-sinai",
+      "name": {
+        "ar": "جنوب سيناء",
+        "en": "South Sinai"
+      },
+      "fee": 90
+    }
   ],
   "payments": [
-    { "id": "cod", "enabled": true, "name": { "ar": "دفع عند الاستلام", "en": "Cash on delivery" }, "note": { "ar": "تدفع للمندوب بعد ما تستلم وتتأكد.", "en": "Pay the courier once you receive and check the order." } },
-    { "id": "instapay", "enabled": true, "name": { "ar": "تحويل إنستاباي", "en": "InstaPay transfer" }, "note": { "ar": "هنبعتلك بيانات التحويل على واتساب بعد تأكيد الطلب.", "en": "We send transfer details on WhatsApp after the order is confirmed." } },
-    { "id": "card", "enabled": false, "name": { "ar": "بطاقة بنكية", "en": "Card payment" }, "note": { "ar": "قريبًا.", "en": "Coming soon." } }
+    {
+      "id": "cod",
+      "name": {
+        "ar": "الدفع عند الاستلام",
+        "en": "Cash on delivery"
+      },
+      "note": {
+        "ar": "تدفع للمندوب بعد ما تفتح الكرتونة وتشوف الجهاز.",
+        "en": "Pay the courier after you open the box and check the device."
+      },
+      "enabled": true
+    },
+    {
+      "id": "card",
+      "name": {
+        "ar": "بطاقة بنكية",
+        "en": "Bank card"
+      },
+      "note": {
+        "ar": "فيزا أو ماستركارد، الصفحة مؤمنة.",
+        "en": "Visa or Mastercard on a secured page."
+      },
+      "enabled": true
+    },
+    {
+      "id": "wallet",
+      "name": {
+        "ar": "محفظة موبايل",
+        "en": "Mobile wallet"
+      },
+      "note": {
+        "ar": "فودافون كاش وأي محفظة بتدعم الدفع أونلاين.",
+        "en": "Vodafone Cash and any wallet that supports online payment."
+      },
+      "enabled": true
+    },
+    {
+      "id": "installments",
+      "name": {
+        "ar": "تقسيط",
+        "en": "Installments"
+      },
+      "note": {
+        "ar": "٦ أو ١٢ شهر مع البنوك المشاركة، بموافقة البنك.",
+        "en": "6 or 12 months with partner banks, subject to bank approval."
+      },
+      "enabled": true
+    }
   ]
 }

@@ -743,3 +743,96 @@ html[dir="rtl"] .fld select { background-position: left 2px center; }
   .hero__title { max-width: 20ch; }
   .hero__facts { max-width: 100%; }
 }
+
+/* ==========================================================================
+   v3 — drawn categories, touch controls, RTL direction, payment chips
+   ========================================================================== */
+
+/* direction-aware icons: a chevron drawn pointing one way flips in RTL */
+html[dir="rtl"] .ic--dir { transform: scaleX(-1); }
+
+/* category cards are illustrated, not photographed */
+.catcard__art { position: absolute; inset: 0; display: grid; place-items: center; background: var(--paper); }
+.catart { width: 68%; height: 68%; color: var(--ink); transition: transform .6s var(--ease-out), color .3s; }
+.catcard:hover .catart { transform: scale(1.06) rotate(-1deg); }
+.catcard__num {
+  background: var(--gold); color: var(--ink); mix-blend-mode: normal;
+  font-family: var(--font-num); font-size: 10px; font-weight: 700; letter-spacing: .08em;
+  padding: 3px 6px; inset-block-start: 8px; inset-inline-start: 8px; z-index: 2;
+}
+
+/* the add control has to exist on touch, where there is no hover */
+@media (hover: none), (max-width: 899px) {
+  .pcard__quick {
+    position: static; transform: none; margin: 0 10px 10px;
+    background: transparent; color: var(--ink); border: 1px solid var(--line);
+  }
+  .pcard__quick:hover, .pcard__quick:active { background: var(--ink); color: var(--cream); border-color: var(--ink); }
+  .pcard__body { padding-bottom: 8px; }
+}
+
+/* payment chips in the ink band */
+.paychips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.paychip {
+  display: inline-flex; align-items: center; gap: 8px;
+  border: 1px solid var(--on-dark-line); padding: 9px 13px;
+  font-size: .8rem; color: rgba(244, 241, 232, .92);
+  transition: border-color .3s, background .3s;
+}
+.paychip .ic { color: var(--gold-2); width: 17px; height: 17px; }
+.paychip:hover { border-color: var(--gold-2); background: rgba(244, 241, 232, .05); }
+.band .btn { margin-top: 22px; }
+
+/* ==========================================================================
+   v3 — account: sign in, sign up, forgot, profile
+   ========================================================================== */
+.only-wide { display: none; }
+@media (min-width: 420px) { .only-wide { display: inline-grid; } }
+
+.auth { display: grid; gap: 0; padding-block: clamp(18px, 3vw, 46px); }
+.auth__panel { display: none; }
+.auth__form h1 { font-size: clamp(1.6rem, 3.4vw, 2.3rem); margin: 10px 0 6px; }
+.auth__lede { color: var(--muted); font-size: .88rem; max-width: 46ch; }
+.auth__fields { margin-top: 20px; border-top: 0; padding-top: 0; }
+.auth__row { display: flex; justify-content: space-between; align-items: center; }
+.auth__foot { margin-top: 18px; font-size: .85rem; color: var(--muted); display: flex; gap: 8px; flex-wrap: wrap; }
+.auth__foot a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.fld__toggle { position: absolute; inset-inline-end: 0; bottom: 8px; font-size: .72rem; color: var(--muted); text-decoration: underline; }
+.auth__sent { display: flex; gap: 10px; align-items: flex-start; background: var(--paper); border: 1px solid var(--line); padding: 14px; font-size: .88rem; margin-top: 20px; }
+.auth__sent .ic { color: var(--gold); flex: 0 0 auto; }
+@media (min-width: 900px) {
+  .auth { grid-template-columns: .85fr 1fr; gap: clamp(30px, 5vw, 70px); align-items: start; }
+  .auth__panel { display: block; background: var(--ink); color: var(--cream); padding: clamp(24px, 3vw, 42px); position: sticky; top: 92px; }
+  .auth__mark { font-size: 54px; color: var(--cream); }
+  .auth__quote { font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; margin-top: 24px; max-width: 20ch; line-height: 1.5; }
+  .auth__rule { height: 1px; background: var(--on-dark-line); margin: 24px 0; }
+  .auth__list { display: grid; gap: 12px; font-size: .85rem; color: rgba(244, 241, 232, .82); }
+  .auth__list li { display: flex; gap: 10px; align-items: center; }
+  .auth__list .ic { color: var(--gold-2); }
+}
+
+.account { padding-block: clamp(18px, 3vw, 40px); }
+.account__head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.account__head h1 { font-size: clamp(1.5rem, 3.6vw, 2.4rem); margin-top: 6px; }
+.account__tabs { display: flex; gap: 6px; overflow-x: auto; padding-block: 14px; scrollbar-width: none; }
+.account__tabs::-webkit-scrollbar { display: none; }
+.account__body { padding-top: 8px; }
+.ordlist { display: grid; gap: 12px; }
+.ordrow { border: 1px solid var(--line-2); background: var(--paper); padding: 14px; }
+.ordrow__top { display: flex; justify-content: space-between; align-items: center; font-size: .8rem; }
+.ordrow__status { font-size: .68rem; background: var(--gold); color: var(--ink); padding: 2px 8px; font-weight: 600; }
+.ordrow__items { display: flex; gap: 8px; margin: 12px 0; flex-wrap: wrap; }
+.ordrow__thumb { position: relative; width: 54px; height: 54px; background: var(--sand); }
+.ordrow__thumb img { width: 100%; height: 100%; object-fit: cover; }
+.ordrow__thumb em { position: absolute; inset-block-end: 0; inset-inline-end: 0; background: var(--ink); color: var(--cream); font-style: normal; font-size: .62rem; padding: 1px 4px; }
+.ordrow__foot { display: flex; gap: 14px; align-items: baseline; font-size: .78rem; color: var(--muted); border-top: 1px solid var(--line-2); padding-top: 10px; }
+.ordrow__foot b { margin-inline-start: auto; color: var(--ink); }
+.paylist { display: grid; gap: 10px; }
+.payrow { display: flex; gap: 12px; align-items: flex-start; border: 1px solid var(--line-2); padding: 12px; background: var(--paper); }
+.payrow .ic { color: var(--gold); flex: 0 0 auto; }
+.payrow b { display: block; font-size: .88rem; }
+.payrow em { font-style: normal; font-size: .78rem; color: var(--muted); }
+.payrow__tag { margin-inline-start: auto; font-size: .68rem; border: 1px solid var(--line); padding: 2px 7px; white-space: nowrap; }
+.addrlist { display: grid; gap: 10px; }
+.addrcard { border: 1px solid var(--line-2); background: var(--paper); padding: 14px; font-size: .86rem; }
+.account__form { max-width: 420px; border-top: 0; padding-top: 0; }
