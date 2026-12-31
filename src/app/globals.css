@@ -525,7 +525,7 @@ html[dir="rtl"] .ticker__track { animation-name: slideR; }
 .catrail { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(220px, 1fr); gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; scrollbar-width: none; }
 .catrail::-webkit-scrollbar { display: none; }
 .catcard { position: relative; scroll-snap-align: start; display: block; background: var(--paper); border: 1px solid var(--line-2); overflow: hidden; }
-.catcard__img { position: relative; aspect-ratio: 4 / 3.1; overflow: hidden; background: var(--sand); }
+.catcard__img { display: block; position: relative; aspect-ratio: 4 / 3.1; overflow: hidden; background: var(--sand); }
 .catcard__img img { width: 100%; height: 100%; object-fit: cover; transition: transform .9s var(--ease-out), filter .5s; }
 .catcard:hover .catcard__img img { transform: scale(1.06); }
 .catcard__num { position: absolute; inset-block-start: 8px; inset-inline-start: 10px; font-family: var(--font-num); font-size: 11px; letter-spacing: .12em; color: var(--cream); mix-blend-mode: difference; }
@@ -753,6 +753,7 @@ html[dir="rtl"] .ic--dir { transform: scaleX(-1); }
 
 /* category cards are illustrated, not photographed */
 .catcard__art { position: absolute; inset: 0; display: grid; place-items: center; background: var(--paper); }
+.catcard__art > svg { width: 68%; height: 68%; }
 .catart { width: 68%; height: 68%; color: var(--ink); transition: transform .6s var(--ease-out), color .3s; }
 .catcard:hover .catart { transform: scale(1.06) rotate(-1deg); }
 .catcard__num {
