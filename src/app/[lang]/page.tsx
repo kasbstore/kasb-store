@@ -81,7 +81,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             {categories.map((c, i) => (
               <Link className="catcard" href={`/${lang}/c/${c.slug}`} key={c.id} data-reveal style={{ "--d": i } as React.CSSProperties}>
                 <span className="catcard__img">
-                  <img src={imgSmall(c.image)} alt={L(c.name, lang)} loading="lazy" />
+                  <img src={c.image} alt={L(c.name, lang)} loading="lazy" />
                   <span className="catcard__num">{String(i + 1).padStart(2, "0")}</span>
                 </span>
                 <span className="catcard__body">
