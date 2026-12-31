@@ -161,6 +161,22 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
         </div>
       </section>
 
+      <section className="sec">
+        <div className="wrap">
+          <div className="sechead">
+            <span className="sechead__idx">05 / {t("promo.title", lang)}</span>
+            <div className="sechead__row"><h2 data-reveal>{t("promo.title", lang)}</h2></div>
+          </div>
+          <div className="promoband" data-reveal>
+            <video className="promoband__vid" src="/brand/promo.mp4" poster="/brand/promo-poster.png" autoPlay muted loop playsInline controls preload="metadata" />
+            <div className="promoband__meta">
+              <p>{t("promo.body", lang)}</p>
+              <a className="btn" href="/brand/promo.mp4" download>{t("promo.download", lang)}</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
     </>
   );
 }

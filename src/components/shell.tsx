@@ -251,7 +251,9 @@ export function Header({ lang }: { lang: Lang }) {
       <header className={`hdr ${stuck ? "is-stuck" : ""}`}>
         <div className="wrap hdr__in">
           <Link className="brand" href={`/${lang}`} aria-label={L(site.brand.name, lang)}>
-            <img src={lang === "ar" ? "/brand/lockup-light.svg" : "/brand/lockup-en-light.svg"} alt={`${L(site.brand.name, lang)} ${site.brand.name.en}`} />
+            {lang === "ar"
+              ? <img src="/brand/lockup-light.svg" alt={`${L(site.brand.name, lang)} ${site.brand.name.en}`} />
+              : <><img className="brand__icon" src="/brand/icon-light.svg" alt="" /><span className="brand__word">KASB</span></>}
           </Link>
 
           <nav className="nav" aria-label={t("nav.categories", lang)}>
