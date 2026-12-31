@@ -49,9 +49,6 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
                 </li>
               ))}
             </ul>
-            <a className="hero__scroll" href="#cats" data-reveal="fade" style={{ "--d": 4 } as React.CSSProperties}>
-              <i /><span>{lang === "ar" ? "اتفرج تحت" : "Scroll"}</span>
-            </a>
           </div>
 
           <div className="hero__media" data-reveal="right">

@@ -25,7 +25,7 @@ export function Lockup({ lang, cls }: { lang: Lang; cls?: string }) {
         fill="none" stroke="currentColor" strokeWidth="15" strokeLinecap="round"
       />
       <text x={c.tx} y={c.ty} fontSize="100" letterSpacing={c.ls} fill="currentColor"
-        style={{ fontFamily: c.font, fontWeight: c.weight }}>{c.word}</text>
+        style={{ fontFamily: c.font, fontWeight: c.weight, direction: "ltr", unicodeBidi: "isolate" }}>{c.word}</text>
       <circle className="lockup__coin" cx={c.coin.cx} cy={c.coin.cy} r={c.coin.r} />
     </svg>
   );
