@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { GridBg, Seal, SpeakerArt } from "@/components/art";
 import { CategoryArt } from "@/components/catart";
+import { HeroScreens } from "@/components/heroScreens";
 import { Icon } from "@/components/icons";
 import { ProductCard } from "@/components/product";
 import {
@@ -55,16 +56,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
 
           <div className="hero__media" data-reveal="right">
             <div className="hero__outline" aria-hidden="true" />
-            <div className="hero__frame hero__frame--video">
-              <video src="/brand/promo.mp4" poster="/brand/promo-poster.png" autoPlay muted loop playsInline controls preload="metadata" />
-              <Link className="hero__chip" href={`/${lang}/p/${hero.slug}`}>
-                <span>
-                  <em>{t("promo.title", lang)}</em>
-                  <b>{L(hero.name, lang)}</b>
-                </span>
-                <Icon name="arrow" cls="ic--sm" />
-              </Link>
-            </div>
+            <HeroScreens />
             <span className="hero__seal" aria-hidden="true"><Seal /></span>
           </div>
         </div>
