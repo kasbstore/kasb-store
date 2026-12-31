@@ -45,6 +45,36 @@ export function ProductCard({ p, lang, i = 0 }: { p: Product; lang: Lang; i?: nu
   );
 }
 
+export function Gallery({ p, lang, out }: { p: Product; lang: Lang; out: boolean }) {
+  const shots = [p.image, ...(p.images || [])];
+  const [i, setI] = useState(0);
+  const [vid, setVid] = useState(false);
+  return (
+    <>
+      <div className="pdp__frame" data-reveal="clip">
+        {vid && p.video ? (
+          <video src={p.video} poster={p.image} autoPlay muted loop playsInline controls preload="metadata" />
+        ) : (
+          <img src={imgSmall(shots[i])} alt={L(p.name, lang)} data-fade />
+        )}
+        {p.badge && !out && <span className="pcard__badge"><Icon name="spark" cls="ic--sm" />{L(p.badge, lang)}</span>}
+      </div>
+      <div className="gal">
+        {shots.map((s, k) => (
+          <button key={k} className={`gal__thumb ${!vid && k === i ? "is-on" : ""}`} onClick={() => { setVid(false); setI(k); }} aria-label={`${k + 1}`}>
+            <img src={imgSmall(s)} alt="" loading="lazy" />
+          </button>
+        ))}
+        {p.video && (
+          <button className={`gal__thumb gal__thumb--vid ${vid ? "is-on" : ""}`} onClick={() => setVid(true)}>
+            <i /><span>{lang === "ar" ? "فيديو" : "Video"}</span>
+          </button>
+        )}
+      </div>
+    </>
+  );
+}
+
 export function BuyPanel({ p, lang }: { p: Product; lang: Lang }) {
   const { add } = useCart();
   const [qty, setQty] = useState(1);

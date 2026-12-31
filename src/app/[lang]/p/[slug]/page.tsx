@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Icon } from "@/components/icons";
-import { BuyPanel, ProductCard } from "@/components/product";
+import { BuyPanel, Gallery, ProductCard } from "@/components/product";
 import {
   bySlug, catById, isLang, L, money, price, products, shipping, t, type Lang,
 } from "@/lib/catalog";
@@ -55,10 +55,7 @@ export default async function ProductPage({ params }: Props) {
 
       <section className="wrap pdp">
         <div className="pdp__media">
-          <div className="pdp__frame" data-reveal="clip">
-            <img src={p.image} alt={L(p.name, lang)} data-fade />
-            {p.badge && !out && <span className="pcard__badge"><Icon name="spark" cls="ic--sm" />{L(p.badge, lang)}</span>}
-          </div>
+          <Gallery p={p} lang={lang} out={out} />
           <div className="pdp__notes">
             <span><Icon name="truck" />{t("product.deliveryBody", lang, { free: price(shipping.policy.freeOver, lang) })}</span>
             <span><Icon name="shield" />{t("product.warrantyBody", lang)}</span>

@@ -103,7 +103,12 @@
         },
         "hex": "#2E4A7D"
       }
-    ]
+    ],
+    "images": [
+      "assets/img/products/zen-x5-2.jpg",
+      "assets/img/products/zen-x5-3.jpg"
+    ],
+    "video": "/img/products/zen-x5.mp4"
   },
   {
     "id": "p-nova-air",
@@ -196,7 +201,12 @@
         },
         "hex": "#2E4A7D"
       }
-    ]
+    ],
+    "images": [
+      "assets/img/products/nova-air-2.jpg",
+      "assets/img/products/nova-air-3.jpg"
+    ],
+    "video": "/img/products/nova-air.mp4"
   },
   {
     "id": "p-slate-tab",
@@ -289,7 +299,12 @@
         },
         "hex": "#2E4A7D"
       }
-    ]
+    ],
+    "images": [
+      "assets/img/products/slate-tab-11-2.jpg",
+      "assets/img/products/slate-tab-11-3.jpg"
+    ],
+    "video": "/img/products/slate-tab-11.mp4"
   },
   {
     "id": "p-ord-14",
@@ -384,7 +399,12 @@
         },
         "hex": "#D5D7DA"
       }
-    ]
+    ],
+    "images": [
+      "assets/img/products/ord-book-14-2.jpg",
+      "assets/img/products/ord-book-14-3.jpg"
+    ],
+    "video": "/img/products/ord-book-14.mp4"
   },
   {
     "id": "p-ord-16-pro",
@@ -482,7 +502,12 @@
         },
         "hex": "#D5D7DA"
       }
-    ]
+    ],
+    "images": [
+      "assets/img/products/ord-book-16-pro-2.jpg",
+      "assets/img/products/ord-book-16-pro-3.jpg"
+    ],
+    "video": "/img/products/ord-book-16-pro.mp4"
   },
   {
     "id": "p-ord-play",
@@ -567,7 +592,12 @@
         },
         "hex": "#D5D7DA"
       }
-    ]
+    ],
+    "images": [
+      "assets/img/products/ord-play-15-2.jpg",
+      "assets/img/products/ord-play-15-3.jpg"
+    ],
+    "video": "/img/products/ord-play-15.mp4"
   },
   {
     "id": "p-studio-anc",
@@ -655,7 +685,12 @@
         },
         "hex": "#EFEDE6"
       }
-    ]
+    ],
+    "images": [
+      "assets/img/products/sona-studio-anc-2.jpg",
+      "assets/img/products/sona-studio-anc-3.jpg"
+    ],
+    "video": "/img/products/sona-studio-anc.mp4"
   },
   {
     "id": "p-air-buds",
@@ -730,7 +765,12 @@
         },
         "hex": "#EFEDE6"
       }
-    ]
+    ],
+    "images": [
+      "assets/img/products/sona-air-buds-2.jpg",
+      "assets/img/products/sona-air-buds-3.jpg"
+    ],
+    "video": "/img/products/sona-air-buds.mp4"
   },
   {
     "id": "p-go-speaker",
@@ -805,6 +845,10 @@
         },
         "hex": "#EFEDE6"
       }
+    ],
+    "images": [
+      "assets/img/products/sona-go-speaker-2.jpg",
+      "assets/img/products/sona-go-speaker-3.jpg"
     ]
   },
   {
@@ -880,6 +924,10 @@
         },
         "hex": "#EFEDE6"
       }
+    ],
+    "images": [
+      "assets/img/products/volt-power-20k-2.jpg",
+      "assets/img/products/volt-power-20k-3.jpg"
     ]
   },
   {
@@ -955,6 +1003,10 @@
         },
         "hex": "#EFEDE6"
       }
+    ],
+    "images": [
+      "assets/img/products/volt-route-6-2.jpg",
+      "assets/img/products/volt-route-6-3.jpg"
     ]
   },
   {
@@ -1040,6 +1092,10 @@
         },
         "hex": "#EFEDE6"
       }
+    ],
+    "images": [
+      "assets/img/products/volt-pulse-watch-2.jpg",
+      "assets/img/products/volt-pulse-watch-3.jpg"
     ]
   },
   {
@@ -1117,6 +1173,10 @@
         },
         "hex": "#16161A"
       }
+    ],
+    "images": [
+      "assets/img/products/view-55-4k-2.jpg",
+      "assets/img/products/view-55-4k-3.jpg"
     ]
   },
   {
@@ -1184,6 +1244,10 @@
         },
         "hex": "#16161A"
       }
+    ],
+    "images": [
+      "assets/img/products/view-65-qled-2.jpg",
+      "assets/img/products/view-65-qled-3.jpg"
     ]
   },
   {
@@ -1264,6 +1328,10 @@
         },
         "hex": "#16161A"
       }
+    ],
+    "images": [
+      "assets/img/products/casa-cold-4d-2.jpg",
+      "assets/img/products/casa-cold-4d-3.jpg"
     ]
   },
   {
@@ -1331,6 +1399,10 @@
         },
         "hex": "#16161A"
       }
+    ],
+    "images": [
+      "assets/img/products/casa-wash-9-2.jpg",
+      "assets/img/products/casa-wash-9-3.jpg"
     ]
   },
   {
@@ -1398,6 +1470,10 @@
         },
         "hex": "#16161A"
       }
+    ],
+    "images": [
+      "assets/img/products/casa-cool-split-2.jpg",
+      "assets/img/products/casa-cool-split-3.jpg"
     ]
   },
   {
@@ -1465,6 +1541,10 @@
         },
         "hex": "#16161A"
       }
+    ],
+    "images": [
+      "assets/img/products/casa-vac-robot-2.jpg",
+      "assets/img/products/casa-vac-robot-3.jpg"
     ]
   },
   {
@@ -1540,6 +1620,10 @@
         },
         "hex": "#16161A"
       }
+    ],
+    "images": [
+      "assets/img/products/kitch-micro-25-2.jpg",
+      "assets/img/products/kitch-micro-25-3.jpg"
     ]
   },
   {
@@ -1615,6 +1699,10 @@
         },
         "hex": "#16161A"
       }
+    ],
+    "images": [
+      "assets/img/products/kitch-kettle-steel-2.jpg",
+      "assets/img/products/kitch-kettle-steel-3.jpg"
     ]
   },
   {
@@ -1693,6 +1781,10 @@
         },
         "hex": "#16161A"
       }
+    ],
+    "images": [
+      "assets/img/products/kitch-crema-pro-2.jpg",
+      "assets/img/products/kitch-crema-pro-3.jpg"
     ]
   },
   {
@@ -1768,6 +1860,10 @@
         },
         "hex": "#16161A"
       }
+    ],
+    "images": [
+      "assets/img/products/kitch-blend-one-2.jpg",
+      "assets/img/products/kitch-blend-one-3.jpg"
     ]
   }
 ]
