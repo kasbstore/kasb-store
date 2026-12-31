@@ -1139,7 +1139,7 @@ a, button, .btn, .ib, .pcard, .catcard, .nav__link, .pcard__media img, .catcard_
 .ticker__track, .ann__track { will-change: transform; }
 
 /* ---------- hero slider: full-height photography with the copy over it ---------- */
-.hero--slider { position: relative; display: block; height: calc(100vh - 104px); min-height: 560px; padding: 0; overflow: hidden; background: var(--cream); }
+.hero--slider { position: relative; display: block; height: calc(100vh - 120px); min-height: 560px; padding: 0; overflow: hidden; background: var(--cream); }
 .hero__slides { position: absolute; inset: 0; z-index: 0; }
 .hero__slide { position: absolute; inset: 0; opacity: 0; transition: opacity 1.4s var(--ease-out); }
 .hero__slide.is-on { opacity: 1; }
@@ -1147,12 +1147,12 @@ a, button, .btn, .ib, .pcard, .catcard, .nav__link, .pcard__media img, .catcard_
 .hero__slide.is-on img { transform: scale(1); }
 .hero__scrim {
   position: absolute; inset: 0; z-index: 1;
-  background: linear-gradient(to left, var(--cream) 0%, color-mix(in srgb, var(--cream) 96%, transparent) 26%,
-    color-mix(in srgb, var(--cream) 62%, transparent) 46%, color-mix(in srgb, var(--cream) 0%, transparent) 70%);
+  background: linear-gradient(to left, var(--cream) 0%, color-mix(in srgb, var(--cream) 92%, transparent) 22%,
+    color-mix(in srgb, var(--cream) 38%, transparent) 46%, color-mix(in srgb, var(--cream) 0%, transparent) 64%);
 }
 html[dir="ltr"] .hero__scrim {
-  background: linear-gradient(to right, var(--cream) 0%, color-mix(in srgb, var(--cream) 96%, transparent) 26%,
-    color-mix(in srgb, var(--cream) 62%, transparent) 46%, color-mix(in srgb, var(--cream) 0%, transparent) 70%);
+  background: linear-gradient(to right, var(--cream) 0%, color-mix(in srgb, var(--cream) 92%, transparent) 22%,
+    color-mix(in srgb, var(--cream) 38%, transparent) 46%, color-mix(in srgb, var(--cream) 0%, transparent) 64%);
 }
 .hero--slider .hero__bg { position: absolute; inset: 0; z-index: 2; color: var(--ink); opacity: .55; pointer-events: none;
   -webkit-mask-image: linear-gradient(to left, #000 0 40%, transparent 62%); mask-image: linear-gradient(to left, #000 0 40%, transparent 62%); }
