@@ -1170,10 +1170,11 @@ html[dir="rtl"] .hero__now em { letter-spacing: .04em; font-size: 11px; }
 .hero__dots button { width: 22px; height: 3px; background: color-mix(in srgb, var(--ink) 22%, transparent); border: 0; padding: 0; cursor: pointer; transition: background .5s var(--ease-out), width .5s var(--ease-out); }
 .hero__dots button.is-on { background: var(--ink); width: 36px; }
 @media (max-width: 900px) {
-  .hero--slider { height: calc(100vh - 98px); min-height: 520px; }
-  .hero__scrim { background: linear-gradient(to top, var(--cream) 0%, color-mix(in srgb, var(--cream) 94%, transparent) 34%, color-mix(in srgb, var(--cream) 0%, transparent) 72%); }
-  .hero__content { justify-content: flex-end; padding-block: 30vh clamp(64px, 12vh, 100px); }
+  .hero--slider { height: auto; min-height: 0; display: flex; flex-direction: column; }
+  .hero__slides { position: relative; inset: auto; height: 48vh; min-height: 300px; }
+  .hero__scrim { display: none; }
+  .hero--slider .hero__bg { display: none; }
+  .hero__content { height: auto; justify-content: flex-start; padding-block: clamp(18px, 3vh, 28px) clamp(18px, 3vh, 28px); }
   .hero__copy { max-width: 100%; }
-  .hero--slider .hero__bg { opacity: .4; -webkit-mask-image: none; mask-image: none; }
-  .hero__foot { inset-inline: 16px; }
+  .hero__foot { position: static; inset: auto; margin-top: 18px; padding-inline: 0; }
 }
