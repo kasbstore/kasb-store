@@ -50,13 +50,12 @@ export const CATEGORY_ART: Record<string, () => ReactNode> = {
   ),
   accessories: () => (
     <Frame>
-      <path d="M74 40h52v34a26 26 0 0 1-52 0z" />
-      <path d="M88 108v22M112 108v22" />
-      <path d="M74 130h52" strokeOpacity=".45" />
-      <path d="M100 130v34a18 18 0 0 0 18 18h26" />
-      <rect x="138" y="168" width="26" height="18" rx="3" />
-      {dot(86, 52, 10)}
-      <path d="M60 40v46" strokeOpacity=".3" />
+      <rect x="64" y="44" width="72" height="58" rx="10" />
+      <path d="M84 44V26M116 44V26" strokeWidth="2.2" />
+      <path d="M100 102v24c0 16 11 26 26 26h22" />
+      <rect x="148" y="140" width="28" height="16" rx="3" />
+      {dot(72, 52, 10)}
+      <path d="M64 118h72" strokeOpacity=".35" />
     </Frame>
   ),
   screens: () => (
@@ -82,12 +81,12 @@ export const CATEGORY_ART: Record<string, () => ReactNode> = {
   ),
   kitchen: () => (
     <Frame>
-      <path d="M58 84h84l-8 86H66z" />
-      <path d="M58 84c0-20 19-34 42-34s42 14 42 34" />
-      <path d="M142 96c18 3 28 13 28 27s-10 22-25 24" />
-      <path d="M74 62h50" strokeOpacity=".4" />
-      {dot(94, 74, 12)}
-      <path d="M66 176h68" strokeOpacity=".5" />
+      <path d="M58 88h84l-9 78H67z" />
+      <path d="M66 88c0-17 15-28 34-28s34 11 34 28" />
+      <path d="M142 104l22-13 5 15-21 12" />
+      <path d="M58 112c-21 7-21 40 0 47" />
+      <path d="M64 178h72" strokeOpacity=".5" />
+      {dot(94, 98, 11)}
     </Frame>
   ),
 };
