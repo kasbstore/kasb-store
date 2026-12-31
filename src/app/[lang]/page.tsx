@@ -127,14 +127,18 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
       <section className="sec sec--ink">
         <div className="wrap band">
           <div>
-            <span className="tech" style={{ color: "var(--gold-2)" }}>03 / {t("home.band.kicker", lang)}</span>
-            <h2 style={{ marginTop: 14 }} data-reveal>{t("home.band.title", lang)}</h2>
-            <p data-reveal style={{ "--d": 1 } as React.CSSProperties}>{t("home.band.body", lang)}</p>
-            <div className="paychips" data-reveal style={{ "--d": 2 } as React.CSSProperties}>
-              {shipping.payments.filter((pm) => pm.enabled).map((pm) => (
-                <span className="paychip" key={pm.id}><Icon name={pm.id === "cod" ? "truck" : pm.id === "card" ? "card" : pm.id === "wallet" ? "phone" : "clock"} cls="ic--sm" />{L(pm.name, lang)}</span>
+            <span className="tech" style={{ color: "var(--gold-2)" }}>03 / {t("home.steps.kicker", lang)}</span>
+            <h2 style={{ marginTop: 14 }} data-reveal>{t("home.steps.title", lang)}</h2>
+            <p data-reveal style={{ "--d": 1 } as React.CSSProperties}>{t("home.steps.body", lang)}</p>
+            <ol className="steps">
+              {[1, 2, 3].map((n) => (
+                <li key={n} data-reveal style={{ "--d": n } as React.CSSProperties}>
+                  <b>{String(n).padStart(2, "0")}</b>
+                  <h3>{t(`home.steps.${n}.t`, lang)}</h3>
+                  <p>{t(`home.steps.${n}.b`, lang)}</p>
+                </li>
               ))}
-            </div>
+            </ol>
             <Link className="btn btn--cream" href={`/${lang}/info/payment/`} data-reveal style={{ "--d": 3 } as React.CSSProperties}>
               {t("home.band.cta", lang)}<Icon name="arrow" cls="ic--sm ic--dir" />
             </Link>

@@ -876,3 +876,10 @@ html[dir="rtl"] .ic--dir { transform: scaleX(-1); }
 .pcard__colors { display: flex; align-items: center; gap: 5px; margin-top: 2px; }
 .pcard__colors i { width: 12px; height: 12px; border-radius: 50%; border: 1px solid var(--line); }
 .pcard__colors em { font-style: normal; font-size: 10px; color: var(--muted); }
+/* ---------- home: how it works ---------- */
+.steps { display: grid; gap: 16px; margin-top: clamp(18px, 2.4vw, 30px); }
+.steps li { display: grid; gap: 7px; align-content: start; padding-top: 13px; border-top: 1px solid rgba(244, 241, 232, .2); }
+.steps b { font-family: var(--font-num); font-size: 11px; letter-spacing: .18em; color: var(--gold-2); font-weight: 600; }
+.steps h3 { font-size: clamp(1rem, 1.5vw, 1.18rem); font-weight: 700; }
+.steps p { font-size: .88rem; line-height: 1.65; color: rgba(244, 241, 232, .72); max-width: 34ch; }
+@media (min-width: 760px) { .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 2.6vw, 34px); } }

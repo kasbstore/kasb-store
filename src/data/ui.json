@@ -706,5 +706,41 @@
   "common.hide": {
     "ar": "إخفاء",
     "en": "Hide"
+  },
+  "home.steps.kicker": {
+    "ar": "إزاي بتشتري",
+    "en": "How it works"
+  },
+  "home.steps.title": {
+    "ar": "من الاختيار لباب البيت في ٣ خطوات",
+    "en": "From pick to doorstep in 3 steps"
+  },
+  "home.steps.body": {
+    "ar": "مفيش تعقيد: تختار، تدفع بالطريقة اللي تريحك، وإحنا نوصل.",
+    "en": "No ceremony: you pick, you pay the way you like, we deliver."
+  },
+  "home.steps.1.t": {
+    "ar": "اختار جهازك",
+    "en": "Pick your device"
+  },
+  "home.steps.1.b": {
+    "ar": "المواصفات مكتوبة بصراحة، والفرق بين الموديلات واضح في صفحة كل جهاز.",
+    "en": "Specs stated plainly, and the difference between models is clear on every product page."
+  },
+  "home.steps.2.t": {
+    "ar": "ادفع بالطريقة اللي تريحك",
+    "en": "Pay the way you like"
+  },
+  "home.steps.2.b": {
+    "ar": "كاش عند الاستلام، بطاقة، محفظة موبايل، أو تقسيط. تختار وقت الأوردر.",
+    "en": "Cash on delivery, card, mobile wallet or instalments. You choose at checkout."
+  },
+  "home.steps.3.t": {
+    "ar": "استلم في ١–٣ أيام",
+    "en": "Delivered in 1–3 days"
+  },
+  "home.steps.3.b": {
+    "ar": "توصيل لكل محافظات مصر، بضمان سنة واستبدال ١٤ يوم.",
+    "en": "Every governorate, with a one-year warranty and 14-day returns."
   }
 }
