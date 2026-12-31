@@ -539,7 +539,7 @@ html[dir="rtl"] .ticker__track { animation-name: slideR; }
 @media (min-width: 760px) {
   .catrail { grid-auto-flow: row; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: visible; }
 }
-@media (min-width: 1180px) { .catrail { grid-template-columns: repeat(7, minmax(0, 1fr)); } .catcard__img { aspect-ratio: 3 / 4; } }
+@media (min-width: 1180px) { .catrail { grid-template-columns: repeat(7, minmax(0, 1fr)); } .catcard__img { aspect-ratio: 1 / 1.12; } }
 
 /* ---------- product grid + card ---------- */
 .pgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: clamp(10px, 1.4vw, 22px); }
@@ -753,7 +753,8 @@ html[dir="rtl"] .ic--dir { transform: scaleX(-1); }
 
 /* category cards are illustrated, not photographed */
 .catcard__art { position: absolute; inset: 0; display: grid; place-items: center; background: var(--paper); }
-.catcard__art > svg { width: 68%; height: 68%; }
+.catcard__art > svg { width: 86%; height: 86%; }
+.catcard .catart { stroke-width: 2.2; }
 .catart { width: 68%; height: 68%; color: var(--ink); transition: transform .6s var(--ease-out), color .3s; }
 .catcard:hover .catart { transform: scale(1.06) rotate(-1deg); }
 .catcard__num {
