@@ -13,6 +13,11 @@ export function ProductCard({ p, lang, i = 0 }: { p: Product; lang: Lang; i?: nu
     <article className={`pcard ${out ? "is-out" : ""}`} data-reveal style={{ "--d": i % 4 } as React.CSSProperties}>
       <Link className="pcard__media" href={`/${lang}/p/${p.slug}`} tabIndex={-1} aria-hidden="true">
         <img src={imgSmall(p.image)} alt="" loading="lazy" data-fade />
+        {p.images && p.images[1] && <img className="pcard__alt" src={imgSmall(p.images[1])} alt="" loading="lazy" />}
+        {p.video && <span className="pcard__vid"><i />{lang === "ar" ? "فيديو" : "Video"}</span>}
+        {p.images && p.images.length > 1 && (
+          <span className="pcard__dots">{p.images.map((_, k) => <i key={k} />)}</span>
+        )}
         {p.badge && !out && <span className="pcard__badge"><Icon name="spark" cls="ic--sm" />{L(p.badge, lang)}</span>}
         {out && <span className="pcard__badge pcard__badge--out">{t("product.out", lang)}</span>}
       </Link>
@@ -20,6 +25,12 @@ export function ProductCard({ p, lang, i = 0 }: { p: Product; lang: Lang; i?: nu
         <span className="pcard__brand">{p.brand}</span>
         <h3 className="pcard__name"><Link href={`/${lang}/p/${p.slug}`}>{L(p.name, lang)}</Link></h3>
         <span className="pcard__tag">{L(p.tagline, lang)}</span>
+        {!!p.colors?.length && (
+          <span className="pcard__colors">
+            {p.colors.slice(0, 4).map((c) => <i key={c.id} style={{ background: c.hex }} title={L(c.name, lang)} />)}
+            {p.colors.length > 4 && <em>+{p.colors.length - 4}</em>}
+          </span>
+        )}
         <div className="pcard__foot">
           <span className="pcard__price">{money(p.price)}<span>{lang === "ar" ? "ج.م" : "EGP"}</span></span>
           {p.compareAt ? <s className="pcard__was">{money(p.compareAt)}</s> : null}

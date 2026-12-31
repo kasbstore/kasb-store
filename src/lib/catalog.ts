@@ -16,7 +16,8 @@ export type Product = {
   id: string; slug: string; sku: string; categoryId: string; brand: string;
   name: Loc; tagline: Loc; description: Loc;
   price: number; compareAt?: number; stock: number; featured?: boolean;
-  badge?: Loc; image: string; specs: Spec[];
+  badge?: Loc; image: string; images?: string[]; video?: string;
+  colors?: { id: string; name: Loc; hex: string }[]; specs: Spec[];
 };
 export type Gov = { id: string; name: Loc; fee: number };
 export type Payment = { id: string; name: Loc; note: Loc; enabled: boolean };

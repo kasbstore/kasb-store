@@ -228,6 +228,13 @@ html[dir="rtl"] .btn:hover .ic--dir { transform: scaleX(-1) translateX(4px); }
 .ann__item { display: inline-flex; align-items: center; gap: .7em; padding: 9px 22px; white-space: nowrap; }
 .ann__item::after { content: ""; width: 4px; height: 4px; background: var(--gold); }
 .ann__item:last-child::after { display: none; }
+@media (max-width: 760px) {
+  .ann__track { animation: none !important; }
+  .ann__item:not(:first-child) { display: none; }
+  .ann { justify-content: center; }
+  .ann__item { white-space: normal; text-align: center; }
+}
+.ticker { -webkit-mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent); mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent); }
 @keyframes slide { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(-50%, 0, 0); } }
 html[dir="rtl"] .ann__track { animation-name: slideR; }
 @keyframes slideR { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(50%, 0, 0); } }
@@ -858,3 +865,14 @@ html[dir="rtl"] .ic--dir { transform: scaleX(-1); }
 .promoband__meta { display: grid; gap: 14px; justify-items: start; max-width: 44ch; }
 .promoband__meta p { color: var(--muted); font-size: .95rem; }
 @media (min-width: 820px) { .promoband { grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: clamp(20px, 3vw, 44px); } }
+
+.pcard__alt { position: absolute; inset: 0; opacity: 0; transition: opacity .6s var(--ease-out); }
+.pcard:hover .pcard__alt, .pcard:focus-within .pcard__alt { opacity: 1; }
+.pcard__vid { position: absolute; inset-block-end: 8px; inset-inline-start: 8px; display: inline-flex; align-items: center; gap: 5px; background: rgba(18,18,13,.72); color: var(--cream); font-size: 10px; letter-spacing: .06em; padding: 4px 7px; }
+.pcard__vid i { width: 0; height: 0; border-inline-start: 6px solid var(--cream); border-block: 4px solid transparent; }
+.pcard__dots { position: absolute; inset-block-start: 8px; inset-inline-end: 10px; display: inline-flex; gap: 4px; }
+.pcard__dots i { width: 5px; height: 5px; background: rgba(244,241,232,.55); border-radius: 50%; }
+.pcard__dots i:first-child { background: var(--gold); }
+.pcard__colors { display: flex; align-items: center; gap: 5px; margin-top: 2px; }
+.pcard__colors i { width: 12px; height: 12px; border-radius: 50%; border: 1px solid var(--line); }
+.pcard__colors em { font-style: normal; font-size: 10px; color: var(--muted); }
