@@ -1,65 +1,52 @@
-# KASB — كسب storefront (v1 preview)
+# KASB — كسب storefront
 
-A static, dependency-free storefront for the KASB electronics and home-appliance store.
-Arabic (RTL) by default, with an English switch. Every string, product, price, category and
-policy on the page is read from `/data` — nothing is hard-coded in the markup.
+Next.js (App Router) + TypeScript + Tailwind v4 storefront for an Egyptian
+electronics and home-appliance shop. Arabic RTL is the default; English is a
+first-class locale, not a translation layer bolted on.
 
-## Open it
+## Stack
 
-Double-click `index.html`. It works straight from the filesystem: no server, no build, no network.
+- Next.js 15 App Router, React 19, TypeScript (strict)
+- Tailwind v4 for layout utilities, with a hand-written design layer in
+  `src/app/globals.css` (tokens, custom controls, motion)
+- No UI kit, no icon package, no animation library, no external CDN
+- Self-hosted fonts (IBM Plex Sans Arabic + Noto Kufi Arabic), 44 subset files
 
-To run it from a server instead (any static host works):
+## Content is data
+
+Nothing a shop owner would edit lives in a component. Products, categories,
+copy, policies, governorates and shipping fees are in `src/data/*.json` and are
+read through `src/lib/catalog.ts`. Swap the JSON and the site changes.
+
+## Structure
 
 ```
-python3 -m http.server 8000   # then open http://localhost:8000
+src/app/[lang]/            ar | en, prerendered per locale
+  page.tsx                 home
+  c/[slug]                 category + filters (brand, sort) via search params
+  p/[slug]                 product detail
+  cart | checkout | order  commerce flow (client state, localStorage)
+  search                   search results
+  info/[slug]              policy pages
+src/components/            icons.tsx (custom set), art.tsx (drawn schematics),
+                           shell.tsx (cart, header, footer, motion), product.tsx,
+                           commerce.tsx
+src/middleware.ts          / -> /ar, unknown prefixes -> /ar/...
 ```
 
-## What is in the box
+## Design notes
 
+- Every glyph in `icons.tsx` is drawn on a 24px grid with a 1.6px stroke and a
+  gold square terminal — the same square-and-dot as the brand mark.
+- `::selection`, scrollbars, focus rings, radios, selects, toasts, skeletons and
+  empty states are all styled; nothing is left at browser default.
+- Motion: page enter, scroll reveals, marquee, cart drawer, card hover, image
+  zoom, logo draw. All of it is disabled under `prefers-reduced-motion`.
+
+## Local
+
+```bash
+npm install
+npm run dev     # http://localhost:3000
+npm run build
 ```
-index.html                 single entry point
-assets/css/styles.css      design system + layout
-assets/css/fonts.css       @font-face for the local fonts
-assets/fonts/              IBM Plex Sans Arabic, IBM Plex Sans, Noto Kufi Arabic (woff2)
-assets/js/app.js           router, views, cart, checkout (vanilla JS, ~650 lines)
-assets/js/catalog.data.js  generated bundle of /data — do not edit by hand
-assets/brand/              KASB lockups and icons (SVG + PNG), motion.webm
-assets/img/products/       product photography, 1400px + 760px variants
-data/site.json             brand, contact, announcements, promises, footer
-data/categories.json       7 categories
-data/products.json         22 products with specs, stock, badges
-data/shipping.json         27 governorates with fees, policies, payment methods
-data/pages.json            shipping / returns / payment pages
-data/ui.json               every interface string, in Arabic and English
-scripts/build-data.mjs     bundles /data into assets/js/catalog.data.js
-docs/PLAN.md               admin dashboard, data model, hosting plan
-CREDITS.md                 image sources and licence
-```
-
-## Editing content
-
-1. Edit the JSON in `/data`.
-2. Run `node scripts/build-data.mjs`.
-3. Reload the page.
-
-`build-data.mjs` is the only build step and it only concatenates JSON. In production the same
-JSON is what the admin dashboard writes to the database, and the site fetches it at runtime.
-
-## Routes
-
-`#/` home · `#/c/<category>` listing · `#/p/<slug>` product · `#/cart` · `#/checkout` ·
-`#/order/<id>` · `#/search?q=` · `#/info/<page>`
-
-## What is real and what is not
-
-Real: layout, RTL/LTR, routing, cart persistence (localStorage), checkout validation against
-real Egyptian mobile prefixes, governorate shipping table, order summary, responsive behaviour.
-
-Not real yet: payment (nothing is charged), order transmission (the order is stored in the
-browser only), stock (numbers are seeded, not reserved), product data and photography
-(placeholder models, placeholder prices, stock photos).
-
-## Browser support
-
-Current Chrome, Safari, Firefox and Edge. Uses CSS logical properties, `:has()` for the selected
-payment row, and `aspect-ratio`. No polyfills.
