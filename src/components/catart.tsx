@@ -7,8 +7,15 @@ const GOLD = "#B08A2E";
 
 function Frame({ children }: { children: ReactNode }) {
   return (
-    <svg className="catart" viewBox="0 0 200 200" fill="none" stroke="currentColor" strokeWidth="1.6"
-      strokeLinecap="square" strokeLinejoin="miter" aria-hidden="true" focusable="false">
+    <svg className="catart" viewBox="0 0 200 200" fill="none" stroke="currentColor" strokeWidth="2.7"
+      strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+      <defs>
+        <pattern id="kasbHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+          <path d="M0 0V8" stroke={GOLD} strokeWidth="0.9" strokeOpacity=".22" />
+        </pattern>
+      </defs>
+      <circle cx="100" cy="96" r="84" fill="url(#kasbHatch)" stroke="none" opacity=".5" />
+      <ellipse cx="100" cy="180" rx="54" ry="6.5" fill={GOLD} stroke="none" opacity=".16" />
       {children}
     </svg>
   );
