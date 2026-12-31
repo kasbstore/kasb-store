@@ -742,5 +742,45 @@
   "home.steps.3.b": {
     "ar": "توصيل لكل محافظات مصر، بضمان سنة واستبدال ١٤ يوم.",
     "en": "Every governorate, with a one-year warranty and 14-day returns."
+  },
+  "home.svc.kicker": {
+    "ar": "خدمة كسب",
+    "en": "KASB service"
+  },
+  "home.svc.title": {
+    "ar": "بنساعدك قبل وبعد الشراء",
+    "en": "We help before and after the sale"
+  },
+  "home.svc.body": {
+    "ar": "الفرق بين متجر بيبيع وستور بيهتم: استشارة، تركيب، وصيانة معتمدة.",
+    "en": "The difference between a shop and a store that cares: advice, installation, certified repair."
+  },
+  "home.svc.1.t": {
+    "ar": "استشارة قبل ما تشتري",
+    "en": "Advice before you buy"
+  },
+  "home.svc.1.b": {
+    "ar": "ابعت ميزانيتك واستخدامك، ونرشح لك موديلين بالفرق بينهم في سطرين.",
+    "en": "Send your budget and use case, we shortlist two models and the real difference between them."
+  },
+  "home.svc.2.t": {
+    "ar": "تركيب وتشغيل",
+    "en": "Installation and setup"
+  },
+  "home.svc.2.b": {
+    "ar": "شاشات، غسالات، تكييفات: بنوصل ونركّب ونظبط الإعدادات قبل ما نمشي.",
+    "en": "TVs, washers, ACs: we deliver, install and set it up before we leave."
+  },
+  "home.svc.3.t": {
+    "ar": "صيانة وقطع غيار",
+    "en": "Repair and spare parts"
+  },
+  "home.svc.3.b": {
+    "ar": "مركز خدمة بقطع أصلية، وتتبع لحالة الجهاز من أول مكالمة لحد الاستلام.",
+    "en": "A service centre with genuine parts, and status tracking from the first call to pickup."
+  },
+  "home.svc.cta": {
+    "ar": "اعرف أكتر عن الشحن والتركيب",
+    "en": "More on delivery and installation"
   }
 }

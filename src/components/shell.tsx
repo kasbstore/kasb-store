@@ -252,8 +252,7 @@ export function Header({ lang }: { lang: Lang }) {
         <div className="wrap hdr__in">
           <Link className="brand" href={`/${lang}`} aria-label={L(site.brand.name, lang)}>
             <img className="brand__icon" src="/brand/icon-light.svg" alt="" />
-            <span className="brand__word">{lang === "ar" ? L(site.brand.name, lang) : "KASB"}</span>
-            <span className="brand__coin" aria-hidden="true" />
+            <span className="brand__word">{lang === "ar" ? L(site.brand.name, lang) : "KASB"}<i className="brand__coin" aria-hidden="true" /></span>
           </Link>
 
           <nav className="nav" aria-label={t("nav.categories", lang)}>
@@ -331,8 +330,7 @@ export function Footer({ lang }: { lang: Lang }) {
           <div>
             <div className="ftr__mark">
               <Mark />
-              <span className="brand__word">{lang === "ar" ? L(site.brand.name, lang) : "KASB"}</span>
-              <span className="brand__coin" aria-hidden="true" />
+              <span className="brand__word">{lang === "ar" ? L(site.brand.name, lang) : "KASB"}<i className="brand__coin" aria-hidden="true" /></span>
             </div>
             <p className="ftr__tag">{L(site.footer.about, lang)}</p>
           </div>

@@ -106,35 +106,6 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             ))}
           </div>
 
-          <div className="secblock">
-            <h3 className="subhead" data-reveal>{t("home.steps.title", lang)}</h3>
-            <p className="subhead__sub" data-reveal>{t("home.steps.body", lang)}</p>
-            <ol className="steps">
-              {[1, 2, 3].map((n) => (
-                <li key={n}>
-                  <b>{String(n).padStart(2, "0")}</b>
-                  <h3>{t(`home.steps.${n}.t`, lang)}</h3>
-                  <p>{t(`home.steps.${n}.b`, lang)}</p>
-                </li>
-              ))}
-            </ol>
-            <Link className="btn btn--line" href={`/${lang}/info/payment/`} data-reveal>
-              {t("home.band.cta", lang)}<Icon name="arrow" cls="ic--sm" />
-            </Link>
-          </div>
-
-          <div className="secblock">
-            <h3 className="subhead" data-reveal>{t("home.promise.title", lang)}</h3>
-            <div className="promises promises--inline">
-              {site.promises.map((p, i) => (
-                <div className="promise" key={p.n} data-reveal style={{ "--d": i } as React.CSSProperties}>
-                  <span className="promise__num">{p.n}</span>
-                  <h3>{L(p.title, lang)}</h3>
-                  <p>{L(p.body, lang)}</p>
-                </div>
-              ))}
-            </div>
-          </div>
         </div>
       </section>
 
@@ -151,6 +122,26 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
           <div className="pgrid pgrid--4">
             {picks.map((p, i) => <ProductCard key={p.id} p={p} lang={lang} i={i} />)}
           </div>
+        </div>
+      </section>
+
+      <section className="sec">
+        <div className="wrap">
+          <div className="sechead">
+            <span className="sechead__idx">03 / {t("home.svc.kicker", lang)}</span>
+            <div className="sechead__row"><h2 data-reveal>{t("home.svc.title", lang)}</h2></div>
+            <p data-reveal style={{ "--d": 1 } as React.CSSProperties}>{t("home.svc.body", lang)}</p>
+          </div>
+          <div className="steps steps--ink">
+            {[1, 2, 3].map((n) => (
+              <div className="stepcard" key={n}>
+                <b>{String(n).padStart(2, "0")}</b>
+                <h3>{t(`home.svc.${n}.t`, lang)}</h3>
+                <p>{t(`home.svc.${n}.b`, lang)}</p>
+              </div>
+            ))}
+          </div>
+          <Link className="btn btn--line" href={`/${lang}/info/shipping/`}>{t("home.svc.cta", lang)}<Icon name="arrow" cls="ic--sm" /></Link>
         </div>
       </section>
 
