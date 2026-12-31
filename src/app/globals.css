@@ -736,3 +736,10 @@ html[dir="rtl"] .fld select { background-position: left 2px center; }
 /* ---------- search page ---------- */
 .searchres { padding-block: clamp(18px, 2.6vw, 32px) 0; }
 .searchq { font-family: var(--font-num); color: var(--gold-3); }
+
+/* tablet: keep the hero from turning into a full-page poster */
+@media (min-width: 600px) and (max-width: 899px) {
+  .hero__frame { aspect-ratio: 4 / 3.1; max-height: 400px; }
+  .hero__title { max-width: 20ch; }
+  .hero__facts { max-width: 100%; }
+}

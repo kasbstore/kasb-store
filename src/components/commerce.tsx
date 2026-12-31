@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { Icon } from "@/components/icons";
 import { EmptyArt } from "@/components/art";
@@ -126,7 +126,7 @@ export function CheckoutView({ lang }: { lang: Lang }) {
     } catch { /* private mode */ }
     setSending(true);
     clear();
-    router.push(`/${lang}/order/${id}`);
+    router.push(`/${lang}/order/?id=${id}`);
   };
 
   const field = (k: string) => ({ className: `fld ${errs[k] ? "is-err" : ""}` });
@@ -211,7 +211,8 @@ export function CheckoutView({ lang }: { lang: Lang }) {
   );
 }
 
-export function OrderView({ lang, id }: { lang: Lang; id: string }) {
+export function OrderView({ lang }: { lang: Lang }) {
+  const id = useSearchParams()?.get("id") || "";
   const [order, setOrder] = useState<Order | null | undefined>(undefined);
   useEffect(() => {
     try {
