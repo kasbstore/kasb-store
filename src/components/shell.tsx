@@ -6,7 +6,7 @@ import {
   createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode,
 } from "react";
 import { Icon } from "@/components/icons";
-import { Mark } from "@/components/art";
+import { Lockup } from "@/components/brand";
 import { L, bySlug, categories, cur, imgSmall, money, price, shipFee, shipping, site, t, type Lang } from "@/lib/catalog";
 
 /* ------------------------------------------------------------------ cart */
@@ -251,8 +251,7 @@ export function Header({ lang }: { lang: Lang }) {
       <header className={`hdr ${stuck ? "is-stuck" : ""}`}>
         <div className="wrap hdr__in">
           <Link className="brand" href={`/${lang}`} aria-label={L(site.brand.name, lang)}>
-            <img className="brand__icon" src="/brand/icon-light.svg" alt="" />
-            <span className="brand__word">{lang === "ar" ? L(site.brand.name, lang) : "KASB"}<i className="brand__coin" aria-hidden="true" /></span>
+            <Lockup lang={lang} />
           </Link>
 
           <nav className="nav" aria-label={t("nav.categories", lang)}>
@@ -329,8 +328,7 @@ export function Footer({ lang }: { lang: Lang }) {
         <div className="ftr__top">
           <div>
             <div className="ftr__mark">
-              <Mark />
-              <span className="brand__word">{lang === "ar" ? L(site.brand.name, lang) : "KASB"}<i className="brand__coin" aria-hidden="true" /></span>
+              <Lockup lang={lang} cls="lockup--ftr" />
             </div>
             <p className="ftr__tag">{L(site.footer.about, lang)}</p>
           </div>

@@ -92,7 +92,6 @@ export function Mark({ cls, anim }: { cls?: string; anim?: boolean }) {
         </mask>
       </defs>
       <rect className="mark__sq" x="24" y="24" width="124" height="124" rx="36" fill="none" stroke="currentColor" strokeWidth="18" mask={`url(#${u})`} />
-      <circle className="mark__dot" cx="146" cy="146" r="26" fill={GOLD} />
     </svg>
   );
 }

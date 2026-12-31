@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { GridBg, Seal, SpeakerArt } from "@/components/art";
+import { GridBg, SpeakerArt } from "@/components/art";
 import { CategoryArt } from "@/components/catart";
 import { HeroScreens } from "@/components/heroScreens";
 import { Icon } from "@/components/icons";
@@ -57,7 +57,6 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
           <div className="hero__media" data-reveal="right">
             <div className="hero__outline" aria-hidden="true" />
             <HeroScreens />
-            <span className="hero__seal" aria-hidden="true"><Seal /></span>
           </div>
         </div>
       </section>
@@ -120,20 +119,20 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
       <section className="sec">
         <div className="wrap">
           <div className="sechead">
-            <span className="sechead__idx">03 / {t("home.svc.kicker", lang)}</span>
-            <div className="sechead__row"><h2 data-reveal>{t("home.svc.title", lang)}</h2></div>
-            <p data-reveal style={{ "--d": 1 } as React.CSSProperties}>{t("home.svc.body", lang)}</p>
+            <span className="sechead__idx">03 / {t("home.guide.kicker", lang)}</span>
+            <div className="sechead__row"><h2 data-reveal>{t("home.guide.title", lang)}</h2></div>
+            <p data-reveal style={{ "--d": 1 } as React.CSSProperties}>{t("home.guide.body", lang)}</p>
           </div>
-          <div className="steps steps--ink">
-            {[1, 2, 3].map((n) => (
-              <div className="stepcard" key={n}>
-                <b>{String(n).padStart(2, "0")}</b>
-                <h3>{t(`home.svc.${n}.t`, lang)}</h3>
-                <p>{t(`home.svc.${n}.b`, lang)}</p>
+          <div className="guide">
+            {[1, 2, 3, 4].map((n) => (
+              <div className="guide__item" key={n} data-reveal style={{ "--d": n } as React.CSSProperties}>
+                <span className="guide__num">{t(`home.guide.${n}.n`, lang)}</span>
+                <h3>{t(`home.guide.${n}.t`, lang)}</h3>
+                <p>{t(`home.guide.${n}.b`, lang)}</p>
               </div>
             ))}
           </div>
-          <Link className="btn btn--line" href={`/${lang}/info/shipping/`}>{t("home.svc.cta", lang)}<Icon name="arrow" cls="ic--sm" /></Link>
+          <Link className="btn btn--line" href={`/${lang}/c/all`}>{t("home.guide.cta", lang)}<Icon name="arrow" cls="ic--sm ic--dir" /></Link>
         </div>
       </section>
 

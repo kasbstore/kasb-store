@@ -782,5 +782,69 @@
   "home.svc.cta": {
     "ar": "اعرف أكتر عن الشحن والتركيب",
     "en": "More on delivery and installation"
+  },
+  "home.guide.kicker": {
+    "ar": "دليل كسب",
+    "en": "Kasb guide"
+  },
+  "home.guide.title": {
+    "ar": "أرقام تختار بيها",
+    "en": "Numbers to choose by"
+  },
+  "home.guide.body": {
+    "ar": "قواعد بسيطة بنستخدمها لما نرشّح جهاز، مبنية على مساحة البيت وطريقة الاستخدام.",
+    "en": "Simple rules we use when we recommend a device, based on your space and how you use it."
+  },
+  "home.guide.1.n": {
+    "ar": "÷ ٢٫٥",
+    "en": "÷ 2.5"
+  },
+  "home.guide.1.t": {
+    "ar": "حجم الشاشة",
+    "en": "Screen size"
+  },
+  "home.guide.1.b": {
+    "ar": "المسافة بينك وبين مكان الجلوس بالسنتيمتر، مقسومة على ٢٫٥، تطلع البوصة المناسبة.",
+    "en": "Your seating distance in centimetres, divided by 2.5, gives the right screen size in inches."
+  },
+  "home.guide.2.n": {
+    "ar": "٦٠ لتر",
+    "en": "60 L"
+  },
+  "home.guide.2.t": {
+    "ar": "لترات الثلاجة",
+    "en": "Fridge litres"
+  },
+  "home.guide.2.b": {
+    "ar": "٦٠ لتر لكل فرد، وزوّد ٥٠ لتر احتياطي لو بتشتري مرة واحدة في الأسبوع.",
+    "en": "60 litres per person, plus 50 in reserve if you shop once a week."
+  },
+  "home.guide.3.n": {
+    "ar": "١٫٥ حصان",
+    "en": "1.5 HP"
+  },
+  "home.guide.3.t": {
+    "ar": "قدرة التكييف",
+    "en": "AC capacity"
+  },
+  "home.guide.3.b": {
+    "ar": "كل ١٠ متر مربع محتاجة حصان ونص في صيف مصر، والغرفة اللي فيها شمس طول اليوم زوّدلها ربع حصان.",
+    "en": "1.5 HP for every 10 m² in an Egyptian summer, and a quarter more for a room that gets sun all day."
+  },
+  "home.guide.4.n": {
+    "ar": "٧ كجم",
+    "en": "7 kg"
+  },
+  "home.guide.4.t": {
+    "ar": "حجم الغسالة",
+    "en": "Washer size"
+  },
+  "home.guide.4.b": {
+    "ar": "٧ كيلو تكفي فردين، وزوّد ٢ كيلو لكل فرد إضافي.",
+    "en": "7 kg covers two people, plus 2 kg for each extra person."
+  },
+  "home.guide.cta": {
+    "ar": "شوف كل الأجهزة",
+    "en": "See every device"
   }
 }
