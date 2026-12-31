@@ -52,8 +52,9 @@ export function Sprite() {
 }
 
 export function Icon({ name, cls }: { name: keyof typeof ICONS | string; cls?: string }) {
+  const dir = name === "arrow" ? "ic--dir" : "";
   return (
-    <svg className={`ic ${cls || ""}`} aria-hidden="true" focusable="false">
+    <svg className={`ic ${dir} ${cls || ""}`} aria-hidden="true" focusable="false">
       <use href={`#ic-${name}`} />
     </svg>
   );

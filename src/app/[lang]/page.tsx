@@ -55,16 +55,16 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
 
           <div className="hero__media" data-reveal="right">
             <div className="hero__outline" aria-hidden="true" />
-            <Link className="hero__frame" href={`/${lang}/p/${hero.slug}`}>
-              <img src={hero.image} alt={L(hero.name, lang)} data-fade />
-              <span className="hero__chip">
+            <div className="hero__frame hero__frame--video">
+              <video src="/brand/promo.mp4" poster="/brand/promo-poster.png" autoPlay muted loop playsInline controls preload="metadata" />
+              <Link className="hero__chip" href={`/${lang}/p/${hero.slug}`}>
                 <span>
-                  <em>{hero.brand}</em>
-                  <b>{money(hero.price)} {lang === "ar" ? "ج.م" : "EGP"}</b>
+                  <em>{t("promo.title", lang)}</em>
+                  <b>{L(hero.name, lang)}</b>
                 </span>
-                <Icon name="arrow" cls="ic--sm ic--dir" />
-              </span>
-            </Link>
+                <Icon name="arrow" cls="ic--sm" />
+              </Link>
+            </div>
             <span className="hero__seal" aria-hidden="true"><Seal /></span>
           </div>
         </div>
@@ -105,6 +105,36 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
               </Link>
             ))}
           </div>
+
+          <div className="secblock">
+            <h3 className="subhead" data-reveal>{t("home.steps.title", lang)}</h3>
+            <p className="subhead__sub" data-reveal>{t("home.steps.body", lang)}</p>
+            <ol className="steps">
+              {[1, 2, 3].map((n) => (
+                <li key={n}>
+                  <b>{String(n).padStart(2, "0")}</b>
+                  <h3>{t(`home.steps.${n}.t`, lang)}</h3>
+                  <p>{t(`home.steps.${n}.b`, lang)}</p>
+                </li>
+              ))}
+            </ol>
+            <Link className="btn btn--line" href={`/${lang}/info/payment/`} data-reveal>
+              {t("home.band.cta", lang)}<Icon name="arrow" cls="ic--sm" />
+            </Link>
+          </div>
+
+          <div className="secblock">
+            <h3 className="subhead" data-reveal>{t("home.promise.title", lang)}</h3>
+            <div className="promises promises--inline">
+              {site.promises.map((p, i) => (
+                <div className="promise" key={p.n} data-reveal style={{ "--d": i } as React.CSSProperties}>
+                  <span className="promise__num">{p.n}</span>
+                  <h3>{L(p.title, lang)}</h3>
+                  <p>{L(p.body, lang)}</p>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 
@@ -120,63 +150,6 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
           </div>
           <div className="pgrid pgrid--4">
             {picks.map((p, i) => <ProductCard key={p.id} p={p} lang={lang} i={i} />)}
-          </div>
-        </div>
-      </section>
-
-      <section className="sec sec--ink">
-        <div className="wrap band">
-          <div>
-            <span className="tech" style={{ color: "var(--gold-2)" }}>03 / {t("home.steps.kicker", lang)}</span>
-            <h2 style={{ marginTop: 14 }} data-reveal>{t("home.steps.title", lang)}</h2>
-            <p data-reveal style={{ "--d": 1 } as React.CSSProperties}>{t("home.steps.body", lang)}</p>
-            <ol className="steps">
-              {[1, 2, 3].map((n) => (
-                <li key={n}>
-                  <b>{String(n).padStart(2, "0")}</b>
-                  <h3>{t(`home.steps.${n}.t`, lang)}</h3>
-                  <p>{t(`home.steps.${n}.b`, lang)}</p>
-                </li>
-              ))}
-            </ol>
-            <Link className="btn btn--cream" href={`/${lang}/info/payment/`} data-reveal style={{ "--d": 3 } as React.CSSProperties}>
-              {t("home.band.cta", lang)}<Icon name="arrow" cls="ic--sm ic--dir" />
-            </Link>
-          </div>
-          <div className="band__art" data-reveal="right"><SpeakerArt /></div>
-        </div>
-      </section>
-
-      <section className="sec">
-        <div className="wrap">
-          <div className="sechead">
-            <span className="sechead__idx">04 / {t("home.promise.title", lang)}</span>
-            <div className="sechead__row"><h2 data-reveal>{t("home.promise.title", lang)}</h2></div>
-          </div>
-          <div className="promises">
-            {site.promises.map((p, i) => (
-              <div className="promise" key={p.n} data-reveal style={{ "--d": i } as React.CSSProperties}>
-                <span className="promise__num">{p.n}</span>
-                <h3>{L(p.title, lang)}</h3>
-                <p>{L(p.body, lang)}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="sec">
-        <div className="wrap">
-          <div className="sechead">
-            <span className="sechead__idx">05 / {t("promo.title", lang)}</span>
-            <div className="sechead__row"><h2 data-reveal>{t("promo.title", lang)}</h2></div>
-          </div>
-          <div className="promoband" data-reveal>
-            <video className="promoband__vid" src="/brand/promo.mp4" poster="/brand/promo-poster.png" autoPlay muted loop playsInline controls preload="metadata" />
-            <div className="promoband__meta">
-              <p>{t("promo.body", lang)}</p>
-              <a className="btn" href="/brand/promo.mp4" download>{t("promo.download", lang)}</a>
-            </div>
           </div>
         </div>
       </section>
