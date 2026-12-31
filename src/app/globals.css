@@ -258,7 +258,7 @@ html[dir="rtl"] .ann__track { animation-name: slideR; }
 .brand__icon { height: clamp(34px, 4vw, 44px); width: auto; }
 html[dir="ltr"] .brand__word { font-family: var(--font-body); font-weight: 600; font-size: clamp(19px, 2.2vw, 24px); letter-spacing: .01em; }
 .brand__word { position: relative; display: inline-block; }
-.brand__coin { position: absolute; inset-inline-end: .1em; bottom: -.08em; width: clamp(5px, .58vw, 7px); height: clamp(5px, .58vw, 7px); border-radius: 50%; background: var(--gold); }
+.brand__coin { position: absolute; inset-inline-end: .02em; bottom: -.1em; width: clamp(5px, .58vw, 7px); height: clamp(5px, .58vw, 7px); border-radius: 50%; background: var(--gold); }
 .ftr__mark { display: inline-flex; align-items: center; gap: 12px; }
 .ftr__mark .brand__coin { background: var(--gold); }
 .brand img { height: clamp(34px, 4vw, 44px); width: auto; }
