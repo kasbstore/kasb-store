@@ -132,7 +132,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             <p data-reveal style={{ "--d": 1 } as React.CSSProperties}>{t("home.steps.body", lang)}</p>
             <ol className="steps">
               {[1, 2, 3].map((n) => (
-                <li key={n} data-reveal style={{ "--d": n } as React.CSSProperties}>
+                <li key={n}>
                   <b>{String(n).padStart(2, "0")}</b>
                   <h3>{t(`home.steps.${n}.t`, lang)}</h3>
                   <p>{t(`home.steps.${n}.b`, lang)}</p>
